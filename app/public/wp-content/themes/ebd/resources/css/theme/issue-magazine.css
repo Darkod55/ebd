@@ -2154,3 +2154,208 @@ body.issue-reader:has(.mag-f1) #issue-stage {
     line-height: 1.5;
   }
 }
+
+.mag.mag-party {
+  --party-paper: #efece5;
+  --party-sky: #c9d0d8;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 0;
+  padding: 0;
+  overflow: hidden;
+  background: var(--party-paper);
+  color: #111;
+}
+
+.mag-party__title {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+}
+
+.mag-party__edit {
+  display: grid;
+  min-width: 0;
+  min-height: 0;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: 0.4rem 0.7rem;
+  padding: var(--mag-pad-y) clamp(1.4rem, 2.8vw, 2.6rem) var(--mag-pad-y) clamp(0.85rem, 1.8vw, 1.5rem);
+  background: var(--party-paper);
+}
+
+.mag-party__name {
+  align-self: center;
+  margin: 0;
+  writing-mode: vertical-rl;
+  transform: rotate(180deg);
+  color: #161616;
+  font-family: var(--font-heading);
+  font-size: clamp(2.7rem, 7.6vh, 4.6rem);
+  font-weight: 500;
+  letter-spacing: -0.03em;
+  line-height: 0.85;
+}
+
+.mag-party__board {
+  display: grid;
+  min-width: 0;
+  min-height: 0;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+  grid-template-rows: minmax(0, 0.72fr) minmax(0, 1.05fr) minmax(0, 0.72fr) minmax(0, 0.9fr) auto;
+  gap: 0.2rem 0.55rem;
+}
+
+.mag-party__item,
+.mag-party__shirt {
+  display: flex;
+  min-width: 0;
+  min-height: 0;
+  flex-direction: column;
+  margin: 0;
+}
+
+.mag-party__item--dress { grid-column: 1; grid-row: 1 / 5; }
+.mag-party__item--ear { grid-column: 2; grid-row: 1; }
+.mag-party__item--bag { grid-column: 2; grid-row: 2; }
+.mag-party__item--shoe { grid-column: 2; grid-row: 3; }
+.mag-party__item--candle { grid-column: 2; grid-row: 4; }
+
+.mag-party__item picture,
+.mag-party__shirt picture {
+  display: block;
+  flex: 1 1 auto;
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+}
+
+.mag-party__item img,
+.mag-party__shirt img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: center;
+}
+
+.mag-party__num {
+  flex: none;
+  color: #161616;
+  font-family: var(--font-heading);
+  font-size: 0.95rem;
+  font-weight: 500;
+  line-height: 1;
+}
+
+.mag-party__item--ear .mag-party__num,
+.mag-party__item--bag .mag-party__num,
+.mag-party__item--shoe .mag-party__num,
+.mag-party__item--candle .mag-party__num {
+  align-self: flex-end;
+  margin-right: 0.35rem;
+}
+
+.mag-party__credits {
+  grid-column: 1 / -1;
+  grid-row: 5;
+  max-width: 18rem;
+  margin: 0.15rem 0 0;
+  color: #111;
+  font-size: 0.72rem;
+  line-height: 1.35;
+}
+
+.mag-party__men {
+  display: flex;
+  min-width: 0;
+  min-height: 0;
+  flex-direction: column;
+  padding: var(--mag-pad-y) var(--mag-pad-x);
+  background: var(--party-sky);
+}
+
+.mag-party__shirt {
+  width: min(48%, 18rem);
+  height: 34%;
+  flex: none;
+}
+
+.issue-layout.mag h2.mag-party__men-title {
+  margin-top: auto !important;
+  margin-bottom: 0 !important;
+}
+
+.mag-party__men-title {
+  color: #111;
+  font-family: var(--font-heading);
+  font-size: clamp(3.4rem, 5.5vw, 5.15rem);
+  font-weight: 500;
+  letter-spacing: -0.04em;
+  line-height: 0.9;
+  white-space: nowrap;
+}
+
+@media (width < 64rem) {
+  .mag.mag-party {
+    display: flex;
+    flex-direction: column;
+    height: auto;
+    overflow: visible;
+  }
+
+  .mag-party__edit,
+  .mag-party__men {
+    min-height: calc(100dvh - var(--issue-nav-offset));
+  }
+
+  .mag-party__edit {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .mag-party__name {
+    writing-mode: horizontal-tb;
+    transform: none;
+    font-size: clamp(2.6rem, 12vw, 3.6rem);
+  }
+
+  .mag-party__board {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: none;
+  }
+
+  .mag-party__item--dress,
+  .mag-party__item--ear,
+  .mag-party__item--bag,
+  .mag-party__item--shoe,
+  .mag-party__item--candle {
+    grid-column: auto;
+    grid-row: auto;
+    height: 42vh;
+  }
+
+  .mag-party__item--ear,
+  .mag-party__item--shoe,
+  .mag-party__item--candle {
+    height: 28vh;
+  }
+
+  .mag-party__credits {
+    max-width: none;
+    font-size: 0.95rem;
+  }
+
+  .mag-party__shirt {
+    width: min(78%, 18rem);
+    height: auto;
+  }
+
+  .mag-party__shirt img {
+    height: auto;
+  }
+
+  .mag-party__men-title {
+    font-size: clamp(3rem, 14vw, 4.4rem);
+  }
+}

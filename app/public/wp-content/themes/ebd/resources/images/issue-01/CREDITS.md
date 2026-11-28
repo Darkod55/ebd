@@ -33,6 +33,12 @@ Unsplash photographs are used under the [Unsplash Licence](https://unsplash.com/
 | `Portrait_Fashion_Braids_Placeholder_EBD_Magazine_2026` | https://www.pexels.com/photo/a-beautiful-woman-in-orange-dress-posing-at-the-camera-12732303/ |
 | `Portrait_Fashion_Satin_Gown_Placeholder_EBD_Magazine_2026` | https://www.pexels.com/photo/studio-shoot-of-an-actress-wearing-a-purple-velvet-dress-with-a-white-flower-22121192/ |
 | `Portrait_Fashion_Trio_Placeholder_EBD_Magazine_2026` | https://www.pexels.com/photo/elegant-trio-in-colorful-printed-dresses-38844512/ |
+| `Still_Party_Dress_Placeholder_EBD_Magazine_2026` | https://www.pexels.com/photo/woman-posing-in-burgundy-dress-19590841/ |
+| `Still_Party_Bag_Placeholder_EBD_Magazine_2026` | https://www.pexels.com/photo/black-bag-on-white-background-22434774/ |
+| `Still_Party_Earrings_Placeholder_EBD_Magazine_2026` | https://www.pexels.com/photo/close-up-of-a-pair-of-earrings-with-colorful-details-and-pearls-22821354/ |
+| `Still_Party_Shoe_Placeholder_EBD_Magazine_2026` | https://www.pexels.com/photo/stilettos-boa-rojo-27018343/ |
+| `Still_Party_Candle_Placeholder_EBD_Magazine_2026` | https://www.pexels.com/photo/mum-oda-kokusu-28260283/ |
+| `Still_Party_Shirt_Placeholder_EBD_Magazine_2026` | https://www.pexels.com/photo/man-in-black-and-white-floral-button-up-shirt-and-white-shorts-9637741/ |
 
 Supplied by the client, resized here. Not Unsplash.
 

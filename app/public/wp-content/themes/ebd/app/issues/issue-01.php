@@ -176,6 +176,57 @@ return [
             ],
         ],
         [
+            'slug' => 'party-edit',
+            'title' => 'Party Edit',
+            'layout' => 'party-edit',
+            'placeholder' => true,
+            'thumbnail' => 'Still_Party_Dress_Placeholder_EBD_Magazine_2026.webp',
+            'data' => [
+                // Swap each file for the real Party Edit and Men’s Picks products when they arrive.
+                'heading' => 'Party Edit',
+                'kicker' => 'Party Edit',
+                'men' => 'Men’s Picks',
+                'credits' => '1. Dress by XX  2. Earrings by XX  3. Bag by Aranyani  4. Shoes by XXX  5. Refillable candle by XXXX',
+                'items' => [
+                    [
+                        'slot' => 'dress',
+                        'n' => '1.',
+                        'file' => 'Still_Party_Dress_Placeholder_EBD_Magazine_2026.webp',
+                        'alt' => 'Placeholder. A woman in a burgundy evening dress. Not the Party Edit dress.',
+                    ],
+                    [
+                        'slot' => 'ear',
+                        'n' => '2.',
+                        'file' => 'Still_Party_Earrings_Placeholder_EBD_Magazine_2026.webp',
+                        'alt' => 'Placeholder. A pair of pearl drop earrings. Not the Party Edit earrings.',
+                    ],
+                    [
+                        'slot' => 'bag',
+                        'n' => '3.',
+                        'file' => 'Still_Party_Bag_Placeholder_EBD_Magazine_2026.webp',
+                        'alt' => 'Placeholder. A black handbag with gold hardware. Not the Aranyani bag.',
+                    ],
+                    [
+                        'slot' => 'shoe',
+                        'n' => '4.',
+                        'file' => 'Still_Party_Shoe_Placeholder_EBD_Magazine_2026.webp',
+                        'alt' => 'Placeholder. A pair of red pointed heels. Not the Party Edit shoes.',
+                    ],
+                    [
+                        'slot' => 'candle',
+                        'n' => '5.',
+                        'file' => 'Still_Party_Candle_Placeholder_EBD_Magazine_2026.webp',
+                        'alt' => 'Placeholder. A gold candle. Not the refillable candle in the edit.',
+                    ],
+                ],
+                'shirt' => [
+                    'n' => '1.',
+                    'file' => 'Still_Party_Shirt_Placeholder_EBD_Magazine_2026.webp',
+                    'alt' => 'Placeholder. A dark floral shirt. Not a Men’s Picks product.',
+                ],
+            ],
+        ],
+        [
             'slug' => 'formula-1',
             'from' => 'formula-1',
             'layout' => 'article-cover',
