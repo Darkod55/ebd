@@ -227,6 +227,35 @@ return [
             ],
         ],
         [
+            'slug' => 'style-identity-gap',
+            'title' => 'Style Identity Gap',
+            'layout' => 'identity-gap',
+            'placeholder' => true,
+            'thumbnail' => 'Ad_Simon_Lloyd_Fish_Jacket_Placeholder_EBD_Magazine_2026.webp',
+            'data' => [
+                // Swap the jacket for the real Simon Lloyd Fish advertisement when the file arrives.
+                'heading' => 'Style Identity Gap: What It Is, Why It<br>Happens and How to Close It',
+                'columns' => [
+                    [
+                        ['text' => 'There\'s a point many women reach where nothing is obviously wrong with their wardrobe, and yet something doesn\'t feel right. You can still get dressed, you have clothes you like, and from the outside you may look perfectly put together, but there is a disconnect between how you feel, how you want to show up and what your clothes are actually communicating.'],
+                        ['text' => 'This is what I describe as the style identity gap: the space between the way you see yourself, the way you want to be perceived and the clothes you actually wear. It isn\'t simply about whether something suits you. Our clothes are part of how we present ourselves to other people, but they also have a relationship with how we experience ourselves, which is why the psychology of clothing, identity and self-perception is relevant to the work I do as a stylist, image consultant and coach. The gap can develop for all sorts of reasons. Your career may have changed, your responsibilities may have increased, your body may have changed.'],
+                    ],
+                    [
+                        ['text' => 'Your understanding of yourself may have evolved, or you may have spent years buying beautiful clothes for the life you imagined you would have while your actual life turned out rather differently. The result can be a wardrobe that looks perfectly acceptable on paper, but doesn\'t feel particularly connected to the woman wearing it.'],
+                        ['text' => 'Placeholder. Closing it is quieter than replacing a wardrobe. I start with the life that is actually being lived: the hours, the rooms, and the way a woman wants to be met when she walks into them. A dress can be right and still answer a question she stopped asking. Nothing has to be thrown away on the first morning. A hem, a cloth she stopped reaching for, a colour that belonged to a life on paper: small edits can bring the rail back into agreement. What she puts on should be able to say, without a speech, who she is on an ordinary Tuesday. The garment should be able to meet her there. A mirror can agree with the woman on paper and still argue with the woman in the room.', 'placeholder' => true],
+                    ],
+                ],
+                'ad' => [
+                    'file' => 'Ad_Simon_Lloyd_Fish_Jacket_Placeholder_EBD_Magazine_2026.webp',
+                    'alt' => 'Placeholder. A purple velvet jacket on a dress form in a shop. Not a Simon Lloyd Fish garment.',
+                    'brand' => 'SIMON LLOYD FISH',
+                    'where' => 'BERKELEY SQUARE — MAYFAIR — LONDON',
+                    'qr' => 'Ad_Simon_Lloyd_Fish_QR_Placeholder_EBD_Magazine_2026.webp',
+                    'qr_alt' => 'Placeholder QR code. It encodes the words Simon Lloyd Fish placeholder.',
+                ],
+            ],
+        ],
+        [
             'slug' => 'formula-1',
             'from' => 'formula-1',
             'layout' => 'article-cover',

@@ -39,6 +39,8 @@ Unsplash photographs are used under the [Unsplash Licence](https://unsplash.com/
 | `Still_Party_Shoe_Placeholder_EBD_Magazine_2026` | https://www.pexels.com/photo/stilettos-boa-rojo-27018343/ |
 | `Still_Party_Candle_Placeholder_EBD_Magazine_2026` | https://www.pexels.com/photo/mum-oda-kokusu-28260283/ |
 | `Still_Party_Shirt_Placeholder_EBD_Magazine_2026` | https://www.pexels.com/photo/man-in-black-and-white-floral-button-up-shirt-and-white-shorts-9637741/ |
+| `Ad_Simon_Lloyd_Fish_Jacket_Placeholder_EBD_Magazine_2026` | https://www.pexels.com/photo/purple-jacket-on-mannequin-19060012/ |
+| `Ad_Simon_Lloyd_Fish_QR_Placeholder_EBD_Magazine_2026` | Generated placeholder. Encodes the words “SIMON LLOYD FISH placeholder”. |
 
 Supplied by the client, resized here. Not Unsplash.
 
