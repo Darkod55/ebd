@@ -88,7 +88,6 @@ return [
                 'tall' => [
                     'Placeholder. A reclaimed dress does not ask you to become someone else. It asks the garment to meet the person who is already there.',
                     'A mirror can agree with a stranger and still argue with you.',
-                    'What you wear can be beautiful and still be a contradiction, until the making of it includes you.',
                 ],
                 'quote' => 'This is a pull quote a repeated line from the story it goes here',
                 'caption' => 'Brands featured: The vintage dress reimagined by The Reclaimery.',
@@ -109,6 +108,38 @@ return [
                     'file' => 'Portrait_Fashion_Red_Gown_Placeholder_EBD_Magazine_2026.webp',
                     'alt' => 'Placeholder. A model in a full-length red gown on a plain grey studio backdrop. Not the Beautiful Contradictions shoot.',
                     'position' => '62% 42%',
+                ],
+            ],
+        ],
+        [
+            'slug' => 'beautiful-contradictions-continued',
+            'title' => 'Beautiful Contradictions',
+            'layout' => 'fashion-essay',
+            'placeholder' => true,
+            'thumbnail' => 'Portrait_Fashion_Group_Placeholder_EBD_Magazine_2026.webp',
+            'data' => [
+                // Swap group and portrait for the real shoot when the files arrive.
+                'heading' => 'Beautiful Contradictions',
+                'paragraphs' => [
+                    'There\'s a point many women reach where nothing is obviously wrong with their wardrobe, and yet something doesn\'t feel right. You can still get dressed, you have clothes you like, and from the outside you may look perfectly put together, but there is a disconnect between how you feel, how you want to show up and what your clothes are actually communicating.',
+                    'This is what I describe as the style identity gap: the space between the way you see yourself, the way you want to be perceived and the clothes you actually wear. It isn\'t simply about whether something suits you. Our clothes are part of how we present ourselves to other people, but they also have a relationship with how we experience ourselves, which is why the psychology of clothing, identity and self-perception is relevant to the work I do as a stylist, image consultant and coach.',
+                    'The gap can develop for all sorts of reasons. Your career may have changed, your responsibilities may have increased, your body may have changed, your understanding of yourself may have evolved, or you may have spent years buying beautiful clothes for the life you imagined you would have while your actual life turned',
+                ],
+                'continuation' => ' out differently from the life you had planned.',
+                'tall' => [
+                    'Placeholder. The wardrobe can catch up. It does not have to be thrown away to do it. The gap closes when the clothes start describing the life you are actually living, not the one the rail was bought for.',
+                ],
+                'quote' => 'The space between the way you see yourself and the clothes you actually wear.',
+                'caption' => 'Brands featured: placeholder.',
+                'group' => [
+                    'file' => 'Portrait_Fashion_Group_Placeholder_EBD_Magazine_2026.webp',
+                    'alt' => 'Placeholder. Three women of different ages in dresses against a grey studio wall. Not the Beautiful Contradictions shoot.',
+                    'position' => 'center 20%',
+                ],
+                'portrait' => [
+                    'file' => 'Portrait_Fashion_Braids_Placeholder_EBD_Magazine_2026.webp',
+                    'alt' => 'Placeholder. A woman with long braids in a coral-red top, looking over her shoulder. Not the Beautiful Contradictions shoot.',
+                    'position' => 'center 18%',
                 ],
             ],
         ],

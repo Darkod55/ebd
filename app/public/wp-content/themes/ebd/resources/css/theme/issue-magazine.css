@@ -1185,7 +1185,8 @@ body.issue-reader:has(.mag-f1) #issue-stage {
 
 @media (min-height: 800px) {
   .mag-fill .mag-tall,
-  .mag-fashion .mag-tall {
+  .mag-fashion .mag-tall,
+  .mag-essay .mag-tall {
     display: block;
   }
 }
@@ -1833,6 +1834,173 @@ body.issue-reader:has(.mag-f1) #issue-stage {
   }
 
   .mag-fashion .mag-tall {
+    display: block;
+  }
+}
+
+.mag.mag-essay {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 0;
+  padding: 0;
+  overflow: hidden;
+  background: var(--color-gray);
+  color: var(--color-body);
+  --fashion-ink: #6e2432;
+}
+
+.mag-essay__title {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+}
+
+.mag-essay__bleed {
+  position: relative;
+  min-width: 0;
+  min-height: 0;
+  margin: 0;
+  overflow: hidden;
+  background: #c4c4c4;
+}
+
+.mag-essay__bleed picture,
+.mag-essay__bleed img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.mag-essay__bleed figcaption {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  margin: 0;
+  padding: 3.2rem 1.2rem 0.95rem;
+  color: #fff;
+  font-size: 0.78rem;
+  font-weight: 500;
+  line-height: 1.35;
+  background: linear-gradient(to top, rgb(8 6 6 / 0.94) 0%, rgb(8 6 6 / 0.9) 62%, rgb(8 6 6 / 0) 100%);
+}
+
+.mag-essay__leaf {
+  display: grid;
+  min-width: 0;
+  min-height: 0;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+  gap: 0 1.15rem;
+  align-items: stretch;
+  padding: var(--mag-pad-y) var(--mag-pad-x);
+}
+
+.mag-essay__text,
+.mag-essay__side {
+  min-width: 0;
+  min-height: 0;
+}
+
+.mag-essay__text {
+  font-size: clamp(0.8125rem, 1.55vh, 0.98rem);
+  line-height: 1.48;
+}
+
+.mag-essay__text p {
+  margin: 0 0 0.7em;
+}
+
+.mag-essay__text p:last-child {
+  margin-bottom: 0;
+}
+
+.mag-essay__text p:first-child::first-letter {
+  float: left;
+  padding: 0.06em 0.12em 0 0;
+  color: var(--color-body);
+  font-family: var(--font-heading);
+  font-size: 4.4rem;
+  font-weight: 500;
+  line-height: 0.72;
+}
+
+.mag-essay__side {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.mag-essay__portrait {
+  display: flex;
+  flex: 1;
+  min-height: 0;
+  margin: 0;
+}
+
+.mag-essay__portrait picture {
+  display: block;
+  flex: 1;
+  min-height: 0;
+  overflow: hidden;
+}
+
+.mag-essay__portrait img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+@media (max-height: 760px) {
+  .mag-essay__text {
+    line-height: 1.385;
+  }
+}
+
+@media (min-height: 800px) {
+  .mag-essay__text {
+    line-height: 1.496;
+  }
+}
+
+.mag-essay__quote {
+  flex: none;
+  margin: 0.85rem 0 0;
+  color: var(--fashion-ink);
+  font-family: var(--font-heading);
+  font-size: clamp(1.45rem, 3vh, 2.05rem);
+  font-style: italic;
+  font-weight: 500;
+  line-height: 1.05;
+}
+
+@media (width < 64rem) {
+  .mag.mag-essay {
+    display: flex;
+    flex-direction: column;
+    height: auto;
+    overflow: visible;
+  }
+
+  .mag-essay__bleed {
+    height: 72vh;
+    flex: none;
+  }
+
+  .mag-essay__leaf {
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+  }
+
+  .mag-essay__portrait {
+    height: 62vh;
+    flex: none;
+  }
+
+  .mag-essay .mag-tall {
     display: block;
   }
 }

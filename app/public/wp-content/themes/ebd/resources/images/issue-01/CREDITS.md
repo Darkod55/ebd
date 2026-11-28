@@ -29,6 +29,8 @@ Unsplash photographs are used under the [Unsplash Licence](https://unsplash.com/
 | `Still_Circuit_Placeholder_EBD_Magazine_2026` | https://www.pexels.com/photo/an-empty-race-track-10106451/ |
 | `Portrait_Fashion_Sequin_Placeholder_EBD_Magazine_2026` | https://www.pexels.com/photo/elegant-woman-in-sequin-gown-studio-portrait-32100320/ |
 | `Portrait_Fashion_Red_Gown_Placeholder_EBD_Magazine_2026` | https://www.pexels.com/photo/elegant-woman-in-red-gown-studio-portrait-30760128/ |
+| `Portrait_Fashion_Group_Placeholder_EBD_Magazine_2026` | https://www.pexels.com/photo/portrait-of-three-smiling-women-in-vibrant-traditional-attire-35034676/ |
+| `Portrait_Fashion_Braids_Placeholder_EBD_Magazine_2026` | https://www.pexels.com/photo/a-beautiful-woman-in-orange-dress-posing-at-the-camera-12732303/ |
 
 Supplied by the client, resized here. Not Unsplash.
 
