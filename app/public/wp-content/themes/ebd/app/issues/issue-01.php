@@ -144,6 +144,38 @@ return [
             ],
         ],
         [
+            'slug' => 'beautiful-contradictions-portrait',
+            'title' => 'Beautiful Contradictions',
+            'layout' => 'fashion-pair',
+            'placeholder' => true,
+            'thumbnail' => 'Portrait_Fashion_Satin_Gown_Placeholder_EBD_Magazine_2026.webp',
+            'data' => [
+                // Swap the portrait and the group for the real shoot when the files arrive.
+                'heading' => 'Beautiful Contradictions',
+                'line' => 'How you feel, how you want to show up and what your clothes are actually communicating.',
+                'columns' => [
+                    [
+                        'Placeholder. A wardrobe collects a life, and then the life moves. The jacket that announced a new job can keep announcing it long after the work has changed shape. The dress bought for evenings you no longer keep still takes the rail, and every morning it asks to be explained.',
+                        'I see this when a woman stands in front of her own clothes and cannot find one thing that sounds like the week she is actually having. The pieces are not failures. They are answers to questions she has stopped asking.',
+                    ],
+                    [
+                        'Placeholder. Dressing for the life you have is quieter than dressing for the life you planned. It means looking at the hours, the rooms and the body you bring into them, and letting the clothes agree. Nothing has to be thrown out to begin.',
+                        'A hem, a cloth you stopped reaching for, a colour that no longer belongs to the day: small edits can close the gap. What you put on should be able to say, without a speech, who you are on an ordinary Tuesday. That is the only standard I hold the clothes to. The garment has to meet you there.',
+                    ],
+                ],
+                'portrait' => [
+                    'file' => 'Portrait_Fashion_Satin_Gown_Placeholder_EBD_Magazine_2026.webp',
+                    'alt' => 'Placeholder. A woman in a full-length purple satin gown on a dark grey studio backdrop. Not the Beautiful Contradictions shoot.',
+                    'position' => 'center 18%',
+                ],
+                'group' => [
+                    'file' => 'Portrait_Fashion_Trio_Placeholder_EBD_Magazine_2026.webp',
+                    'alt' => 'Placeholder. Three women in bright dresses in a studio. Not the Beautiful Contradictions shoot.',
+                    'position' => 'center 16%',
+                ],
+            ],
+        ],
+        [
             'slug' => 'formula-1',
             'from' => 'formula-1',
             'layout' => 'article-cover',

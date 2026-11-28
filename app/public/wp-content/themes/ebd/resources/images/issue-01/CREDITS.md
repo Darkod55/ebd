@@ -31,6 +31,8 @@ Unsplash photographs are used under the [Unsplash Licence](https://unsplash.com/
 | `Portrait_Fashion_Red_Gown_Placeholder_EBD_Magazine_2026` | https://www.pexels.com/photo/elegant-woman-in-red-gown-studio-portrait-30760128/ |
 | `Portrait_Fashion_Group_Placeholder_EBD_Magazine_2026` | https://www.pexels.com/photo/portrait-of-three-smiling-women-in-vibrant-traditional-attire-35034676/ |
 | `Portrait_Fashion_Braids_Placeholder_EBD_Magazine_2026` | https://www.pexels.com/photo/a-beautiful-woman-in-orange-dress-posing-at-the-camera-12732303/ |
+| `Portrait_Fashion_Satin_Gown_Placeholder_EBD_Magazine_2026` | https://www.pexels.com/photo/studio-shoot-of-an-actress-wearing-a-purple-velvet-dress-with-a-white-flower-22121192/ |
+| `Portrait_Fashion_Trio_Placeholder_EBD_Magazine_2026` | https://www.pexels.com/photo/elegant-trio-in-colorful-printed-dresses-38844512/ |
 
 Supplied by the client, resized here. Not Unsplash.
 
