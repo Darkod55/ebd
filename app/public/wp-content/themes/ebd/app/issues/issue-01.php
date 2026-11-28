@@ -70,6 +70,49 @@ return [
             ],
         ],
         [
+            'slug' => 'beautiful-contradictions',
+            'title' => 'Beautiful Contradictions',
+            'layout' => 'fashion-feature',
+            'placeholder' => true,
+            'thumbnail' => 'Portrait_Fashion_Red_Gown_Placeholder_EBD_Magazine_2026.webp',
+            'data' => [
+                // Swap left and right for the real Beautiful Contradictions shoot when the files arrive.
+                'heading' => 'Beautiful Contradictions',
+                'byline' => 'Roberta Lee',
+                'opening' => 'There\'s a point many women reach where nothing is obviously wrong with their wardrobe, and yet something doesn\'t feel right. You can still get dressed, you have clothes you like, and from the outside you may look perfectly put together, but there is a disconnect between how you feel, how',
+                'continuation' => ' you hope to be met, and the woman you meant the clothes to speak for.',
+                'more' => [
+                    'Placeholder. The dress can be right and still feel like someone else’s decision. A vintage cut, taken apart and sewn again, puts that choice back in your hands.',
+                    'The clothes you already own are not the problem. The problem is the morning they stop sounding like you.',
+                ],
+                'tall' => [
+                    'Placeholder. A reclaimed dress does not ask you to become someone else. It asks the garment to meet the person who is already there.',
+                    'A mirror can agree with a stranger and still argue with you.',
+                    'What you wear can be beautiful and still be a contradiction, until the making of it includes you.',
+                ],
+                'quote' => 'This is a pull quote a repeated line from the story it goes here',
+                'caption' => 'Brands featured: The vintage dress reimagined by The Reclaimery.',
+                'credits' => [
+                    ['role' => 'Photography', 'names' => 'Natalia Ruszczuk'],
+                    ['role' => 'Creative direction', 'names' => 'Roberta Lee'],
+                    ['role' => 'Styling', 'names' => 'Roberta Lee'],
+                    ['role' => 'Hair & make-up', 'names' => 'Viorela Coman'],
+                    ['role' => 'Models', 'names' => 'Beth M, Savannah P, Emma T, Rae B, Elainea E'],
+                    ['role' => 'Modelling agency', 'names' => 'Zebedee Talent'],
+                ],
+                'left' => [
+                    'file' => 'Portrait_Fashion_Sequin_Placeholder_EBD_Magazine_2026.webp',
+                    'alt' => 'Placeholder. A model in a sequinned evening dress against a plain grey studio wall. Not the Beautiful Contradictions shoot.',
+                    'position' => 'center 12%',
+                ],
+                'right' => [
+                    'file' => 'Portrait_Fashion_Red_Gown_Placeholder_EBD_Magazine_2026.webp',
+                    'alt' => 'Placeholder. A model in a full-length red gown on a plain grey studio backdrop. Not the Beautiful Contradictions shoot.',
+                    'position' => '62% 42%',
+                ],
+            ],
+        ],
+        [
             'slug' => 'formula-1',
             'from' => 'formula-1',
             'layout' => 'article-cover',
