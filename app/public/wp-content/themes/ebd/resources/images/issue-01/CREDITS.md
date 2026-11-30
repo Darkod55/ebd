@@ -56,3 +56,11 @@ Supplied by the client, resized here. Not Unsplash.
 | `Packshot_Orveda_Healing_Sap_EBD_Magazine_2026` | Source file is named Vital SAP. Used for the product the article calls The Healing Sap. |
 
 Advertisers in `app/issues/ads.php` (Maison Aurelle, Sable Route, Halden & Co., Vesper Atelier, Brancaster House, Lumen Press) are fictional.
+
+## Blog sample
+
+The local sample post “Fashion & Beauty Certifications” uses a Pexels photograph as its featured image. Related sample cards reuse Issue 01 placeholders already listed above.
+
+| File | Source |
+| --- | --- |
+| Featured image, red wax seal on a brown envelope | https://www.pexels.com/photo/brown-envelope-with-red-wax-seal-7190500/ |

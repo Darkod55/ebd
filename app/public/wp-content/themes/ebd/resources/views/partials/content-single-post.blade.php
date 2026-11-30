@@ -2,63 +2,33 @@
   $parsed = \App\helpers()->getContentWithToc();
   $content = $parsed['content'];
   $toc = $parsed['toc'];
-  $categories = get_the_category();
   $relatedPosts = \App\helpers()->getRelatedPosts((int) get_the_ID());
-  $gap = '20px';
-  $relatedGridStyle = implode('; ', [
-    '--grid-min-mobile: ' . \App\helpers()->resolveGridTrackMin('100%', $gap),
-    '--grid-min-tablet: ' . \App\helpers()->resolveGridTrackMin('2', $gap),
-    '--grid-min-desktop: ' . \App\helpers()->resolveGridTrackMin('3', $gap),
-    '--grid-gap-col: ' . $gap,
-    '--grid-gap-row: ' . $gap,
-  ]);
+  $hasThumb = has_post_thumbnail();
 @endphp
 
-<article class="{{ implode(' ', get_post_class(['mpx-single-post-article', 'h-entry'])) }}">
-  <section class="p-clamp-xl bg-secondary text-white bs-block">
-    <div class="container">
-      <h1 class="p-name mb-4">{!! get_the_title() !!}</h1>
-      <div class="mpx-single-post__meta">
-        <span class="mpx-single-post__meta-item">
-          <span class="mpx-single-post__meta-icon" aria-hidden="true">
-            {!! \App\helpers()->getSvg(['icon' => 'calendar', 'width' => 18, 'title' => '']) !!}
-          </span>
-          <time class="dt-published" datetime="{{ get_post_time('c', true) }}">
-            {{ get_the_date('F j, Y') }}
-          </time>
-        </span>
+<article class="{{ implode(' ', get_post_class('mpx-single-post-article h-entry')) }}" x-data="postToc">
+  <header class="post-hero {{ $hasThumb ? 'has-image' : 'is-fallback' }}">
+    @if ($hasThumb)
+      {!! get_the_post_thumbnail(null, 'full', [
+        'class' => 'post-hero__media',
+        'alt' => '',
+        'aria-hidden' => 'true',
+        'decoding' => 'async',
+      ]) !!}
+      <div class="post-hero__scrim" aria-hidden="true"></div>
+    @endif
 
-        @if (! empty($categories))
-          <span class="mpx-single-post__meta-item">
-            <span class="mpx-single-post__meta-icon" aria-hidden="true">
-              {!! \App\helpers()->getSvg(['icon' => 'tag', 'width' => 18, 'title' => '']) !!}
-            </span>
-            <span class="mpx-single-post__meta-categories">
-              @foreach ($categories as $index => $cat)
-                @if ($index > 0)
-                  <span aria-hidden="true">, </span>
-                @endif
-                <a href="{{ get_category_link($cat) }}" class="mpx-single-post__meta-link">
-                  {{ $cat->name }}
-                </a>
-              @endforeach
-            </span>
-          </span>
-        @endif
-      </div>
+    <div class="post-hero__inner px-clamp">
+      <h1 class="p-name">{!! get_the_title() !!}</h1>
     </div>
-  </section>
+  </header>
 
-  <section class="p-clamp-xl">
-    <div class="container">
+  <section class="post-body py-clamp-xl">
+    <div class="container px-clamp">
       <div class="mpx-single-post{{ empty($toc) ? ' is-full' : '' }}">
         @if (! empty($toc))
           <aside class="mpx-single-post__aside" aria-label="{{ __('Table of contents', 'sage') }}">
-            <nav
-              class="mpx-toc"
-              x-data="{ open: false }"
-              :class="{ 'is-open': open }"
-            >
+            <nav class="mpx-toc" :class="{ 'is-open': open }">
               <button
                 type="button"
                 class="mpx-toc__toggle"
@@ -66,19 +36,22 @@
                 :aria-expanded="open.toString()"
                 aria-controls="mpx-toc-panel"
               >
-                {{ __('Table of Contents', 'sage') }}
+                {{ __('Contents', 'sage') }}
               </button>
 
-              <p class="mpx-toc__label">{{ __('Table of Contents', 'sage') }}</p>
+              <p class="mpx-toc__label" id="mpx-toc-label">{{ __('Contents', 'sage') }}</p>
 
               <div id="mpx-toc-panel" class="mpx-toc__panel">
-                <ol class="mpx-toc__list">
+                <ol class="mpx-toc__list" aria-labelledby="mpx-toc-label">
                   @foreach ($toc as $item)
                     <li class="mpx-toc__item mpx-toc__item--h2">
                       <a
                         href="#{{ $item['id'] }}"
                         class="mpx-toc__link"
-                        @click="if (! window.matchMedia('(min-width: 64rem)').matches) open = false"
+                        data-toc="{{ $item['id'] }}"
+                        :class="{ 'is-active': active === $el.dataset.toc }"
+                        :aria-current="active === $el.dataset.toc ? 'location' : false"
+                        @click="go($event)"
                       >
                         {{ $item['title'] }}
                       </a>
@@ -90,7 +63,10 @@
                               <a
                                 href="#{{ $child['id'] }}"
                                 class="mpx-toc__link"
-                                @click="if (! window.matchMedia('(min-width: 64rem)').matches) open = false"
+                                data-toc="{{ $child['id'] }}"
+                                :class="{ 'is-active': active === $el.dataset.toc }"
+                                :aria-current="active === $el.dataset.toc ? 'location' : false"
+                                @click="go($event)"
                               >
                                 {{ $child['title'] }}
                               </a>
@@ -106,20 +82,8 @@
           </aside>
         @endif
 
-        <div class="mpx-single-post__main">
-          @if (has_post_thumbnail())
-            <figure class="mpx-single-post__featured">
-              {!! get_the_post_thumbnail(null, 'large', [
-                'class' => 'mpx-single-post__featured-img',
-              ]) !!}
-            </figure>
-          @endif
-
-          <div class="e-content mpx-single-post__content">
-            {!! $content !!}
-          </div>
-
-          @include('partials.post-newsletter')
+        <div class="mpx-single-post__main e-content mpx-single-post__content">
+          {!! $content !!}
         </div>
       </div>
     </div>
@@ -127,27 +91,45 @@
 </article>
 
 @if (! empty($relatedPosts))
-  <section class="p-clamp-xl mpx-related-posts pt-0">
-    <div class="container">
-      <h2 class="mpx-related-posts__title">{{ __('Related posts', 'sage') }}</h2>
-
-      <div
-        class="blog-posts-list mpx-cards grid-auto-cards grid-auto-cards-gap"
-        style="{!! esc_attr($relatedGridStyle) !!}"
-      >
+  <section class="post-related py-clamp-xl" aria-labelledby="post-related-title">
+    <div class="container px-clamp">
+      <h2 id="post-related-title" class="post-related__title">{{ __('Related posts', 'sage') }}</h2>
+      <div class="post-related__grid">
         @foreach ($relatedPosts as $relatedPost)
           @php
-            $GLOBALS['post'] = $relatedPost;
-            setup_postdata($relatedPost);
+            $relatedId = (int) $relatedPost->ID;
+            $relatedUrl = get_permalink($relatedPost);
+            $relatedTitle = get_the_title($relatedPost);
+            $relatedExcerpt = trim(wp_strip_all_tags(get_the_excerpt($relatedPost)));
           @endphp
-          @include('partials.content-post')
+          <article class="post-related__card">
+            <a class="post-related__media" href="{{ $relatedUrl }}" tabindex="-1" aria-hidden="true">
+              @if (has_post_thumbnail($relatedId))
+                {!! get_the_post_thumbnail($relatedId, 'large', [
+                  'class' => 'post-related__image',
+                  'alt' => '',
+                ]) !!}
+              @else
+                <span class="post-related__fallback"></span>
+              @endif
+            </a>
+            <h3 class="post-related__name">
+              <a href="{{ $relatedUrl }}">{!! $relatedTitle !!}</a>
+            </h3>
+            @if ($relatedExcerpt !== '')
+              <p class="post-related__excerpt">{{ wp_trim_words($relatedExcerpt, 22) }}</p>
+            @else
+              <time class="post-related__date" datetime="{{ get_the_date(DATE_W3C, $relatedPost) }}">
+                {{ get_the_date('', $relatedPost) }}
+              </time>
+            @endif
+            <a class="post-related__more" href="{{ $relatedUrl }}">
+              {{ __('Read', 'sage') }}
+              <span class="sr-only">{{ $relatedTitle }}</span>
+            </a>
+          </article>
         @endforeach
-        @php
-          wp_reset_postdata();
-        @endphp
       </div>
     </div>
   </section>
 @endif
-
-{!! \App\helpers()->renderBlockPattern('Logos with Text') !!}

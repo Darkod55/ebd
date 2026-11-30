@@ -371,6 +371,64 @@ document.querySelectorAll('dialog.mpx-featured-modal').forEach((dialog) => {
   });
 });
 
+document.addEventListener('alpine:init', () => {
+  Alpine.data('postToc', () => ({
+    open: false,
+    active: '',
+
+    init() {
+      const header = document.getElementById('main-header');
+      const headings = [...this.$root.querySelectorAll('.mpx-single-post__content :is(h2, h3)[id]')];
+      const setOffset = () => {
+        const height = header ? header.getBoundingClientRect().height : 0;
+        const offset = Math.ceil(height + 16);
+        document.documentElement.style.setProperty('--post-sticky-top', `${offset}px`);
+      };
+
+      setOffset();
+      window.addEventListener('resize', setOffset);
+
+      if (! headings.length) {
+        return;
+      }
+
+      const mark = () => {
+        const line = (header ? header.getBoundingClientRect().height : 0) + 24;
+        let current = headings[0].id;
+
+        headings.forEach((heading) => {
+          if (heading.getBoundingClientRect().top <= line) {
+            current = heading.id;
+          }
+        });
+
+        this.active = current;
+      };
+
+      mark();
+      window.addEventListener('scroll', mark, { passive: true });
+    },
+
+    go(event) {
+      const id = event.currentTarget?.dataset?.toc;
+      const target = id ? document.getElementById(id) : null;
+
+      if (! target) {
+        return;
+      }
+
+      event.preventDefault();
+      const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      target.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'start' });
+      history.replaceState(null, '', `#${id}`);
+
+      if (! window.matchMedia('(min-width: 64rem)').matches) {
+        this.open = false;
+      }
+    },
+  }));
+});
+
 Alpine.start();
 
 if (window.scrollY > 0) document.body.classList.add('scrolled');
