@@ -10,6 +10,7 @@
 */
 @import "./theme/buttons.css";
 @import "./theme/home.css";
+@import "./theme/holding.css";
 @import "./theme/forms.css";
 @import "./theme/nav.css";
 @import "./theme/typography.css";
