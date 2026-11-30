@@ -6,7 +6,8 @@ Unsplash photographs are used under the [Unsplash Licence](https://unsplash.com/
 
 | File | Source |
 | --- | --- |
-| `Cover_Fashion_Editorial_Placeholder_EBD_Magazine_2026` | https://images.unsplash.com/photo-1490481651871-ab68de25d43d |
+| `Still_Opener_Film_Placeholder_EBD_Magazine_2026` | https://www.pexels.com/photo/smiling-woman-in-black-blazer-fidgeting-with-sleeves-27086886/ |
+| `Portrait_Cover_Green_Gown_Placeholder_EBD_Magazine_2026` | https://www.pexels.com/photo/a-woman-in-a-green-dress-sitting-on-a-black-background-27731757/ |
 | `Portrait_Placeholder_Woman_01_EBD_Magazine_2026` | https://images.unsplash.com/photo-1534528741775-53994a69daeb |
 | `Portrait_Placeholder_Man_01_EBD_Magazine_2026` | https://images.unsplash.com/photo-1500648767791-00dcc994a43e |
 | `Portrait_Placeholder_Woman_02_EBD_Magazine_2026` | https://images.unsplash.com/photo-1524504388940-b1c1722653e1 |

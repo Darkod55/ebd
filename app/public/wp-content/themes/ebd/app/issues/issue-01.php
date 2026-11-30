@@ -14,7 +14,38 @@ return [
     'spreads' => [
         [
             'slug' => 'cover',
-            'title' => 'Cover',
+            'title' => 'A new chapter',
+            'layout' => 'issue-opener',
+            'placeholder' => true,
+            'thumbnail' => 'Portrait_Cover_Green_Gown_Placeholder_EBD_Magazine_2026.webp',
+            'data' => [
+                'mark' => 'EBD',
+                'cover' => [
+                    'file' => 'Portrait_Cover_Green_Gown_Placeholder_EBD_Magazine_2026.webp',
+                    'alt' => 'Placeholder. A woman in a dark green satin dress. Not the Issue 01 cover photograph.',
+                    'issue' => 'Issue 01 · Dec 2026',
+                    'chapter' => 'A new chapter',
+                    'mark' => 'EBD',
+                    'magazine' => 'Magazine',
+                    'picks' => 'Style Picks for Christmas & beyond',
+                    'headline' => 'Redefining what luxury means',
+                    'line' => 'Beautiful Contradictions of life',
+                ],
+                'film' => [
+                    'file' => 'Still_Opener_Film_Placeholder_EBD_Magazine_2026.webp',
+                    'alt' => 'Placeholder still. A woman in a black blazer, smiling. Not the Issue 01 film.',
+                    'play' => 'Play. The film is still to come.',
+                ],
+                'pillars' => [
+                    ['n' => '01', 'title' => 'Our Legacy', 'text' => 'Founded in 2017 as an ethical fashion directory, with core values that will continue to shape our work.'],
+                    ['n' => '02', 'title' => 'Our Past', 'text' => 'Nearly a decade of building, learning, and refining – now seeing sustainability through a more discerning lens.'],
+                    ['n' => '03', 'title' => 'Our Future', 'text' => 'A new luxury editorial magazine, backed by a directory of brands – where aesthetics, ethics and sustainability are the standard.'],
+                ],
+            ],
+        ],
+        [
+            'slug' => 'show-the-love',
+            'title' => 'Show the Love',
             'layout' => 'cover-masthead',
             'placeholder' => true,
             'thumbnail' => 'Cover_Fashion_Editorial_Placeholder_EBD_Magazine_2026.webp',
