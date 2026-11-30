@@ -3,7 +3,7 @@
 @php
   $film = get_theme_file_uri('resources/video/ebd-hero.mp4');
   $poster = get_theme_file_uri('resources/video/ebd-hero-poster.jpg');
-  $about = \App\DemoCatalog::url('about');
+  $about = home_url('/about/');
   $contact = \App\DemoCatalog::url('contact');
   $chapters = [
       ['n' => '01', 'title' => 'Our Legacy', 'text' => 'Founded in 2017 as an ethical fashion directory, with core values that will continue to shape our work.', 'href' => $about.'#legacy'],

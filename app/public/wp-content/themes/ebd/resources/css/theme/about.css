@@ -1,0 +1,578 @@
+/**
+ * About page. Same paper masthead as the live holding site.
+ */
+.ebd-about {
+  overflow-x: clip;
+  background: #f6f3ec;
+  color: #111111;
+}
+
+.ebd-about .ebd-logo {
+  color: #111111;
+}
+
+.ebd-about .masthead {
+  border-bottom: 1px solid rgba(198, 164, 107, 0.28);
+}
+
+.ebd-about .masthead nav a {
+  color: #8a857c;
+}
+
+.ebd-about .masthead nav a.is-current,
+.ebd-about .masthead nav a:hover,
+.ebd-about .masthead nav a:focus-visible {
+  color: #111111;
+}
+
+.ebd-about .eyebrow {
+  margin: 0;
+  color: #8d6a38;
+  font-size: 0.6875rem;
+  font-weight: 500;
+  letter-spacing: 0.28em;
+  line-height: 1.4;
+  text-transform: uppercase;
+}
+
+.ebd-about .gold-rule {
+  width: 48px;
+  height: 1px;
+  margin: 0;
+  border: 0;
+  background: #c6a46b;
+}
+
+.ebd-about h1,
+.ebd-about h2,
+.ebd-about h3 {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-weight: 300;
+  letter-spacing: 0.01em;
+  line-height: 1.05;
+}
+
+.ebd-about h1 {
+  margin: 1rem 0;
+  font-size: clamp(2.8rem, 7vw, 5.4rem);
+  color: #111111;
+}
+
+.ebd-about h1 em,
+.ebd-about h2 {
+  font-style: italic;
+}
+
+.ebd-about h2 {
+  margin: 1.75rem 0 2rem;
+  font-size: clamp(2rem, 4vw, 3rem);
+  color: #111111;
+}
+
+.about-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr);
+  grid-template-areas: 'intro plate' 'lede lede';
+  gap: 1.5rem clamp(1.75rem, 4vw, 3.5rem);
+  align-items: start;
+  padding-top: clamp(4.5rem, 10vw, 8rem);
+  padding-bottom: clamp(1.5rem, 3.5vw, 2.5rem);
+}
+
+.about-hero__intro {
+  grid-area: intro;
+}
+
+.about-hero__plate {
+  grid-area: plate;
+  margin: 0;
+}
+
+.about-hero__plate img {
+  display: block;
+  width: 100%;
+  height: auto;
+  filter: drop-shadow(0 8px 18px rgba(8, 8, 8, 0.14));
+}
+
+.about-hero__lede {
+  grid-area: lede;
+  max-width: 30rem;
+  margin: 0 auto;
+  color: #3a3934;
+  font-size: 1rem;
+  font-weight: 300;
+  line-height: 1.7;
+  text-align: center;
+}
+
+.about-hero__lede em {
+  display: block;
+  margin-top: 1rem;
+  color: #8d6a38;
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: 1.05em;
+  font-style: italic;
+  font-weight: 400;
+  line-height: 1.45;
+}
+
+.about-chapter {
+  padding-top: clamp(4rem, 9vw, 6.5rem);
+  scroll-margin-top: 1.5rem;
+}
+
+.about-chapter.is-centered {
+  text-align: center;
+}
+
+.about-chapter.is-centered .gold-rule,
+.about-chapter.is-centered .eyebrow {
+  margin-inline: auto;
+}
+
+.about-chapter__body {
+  max-width: 40rem;
+  margin-inline: auto;
+  color: #3a3934;
+  font-weight: 300;
+  line-height: 1.7;
+}
+
+.about-chapter__body p + p {
+  margin-top: 1.5rem;
+}
+
+.about-chapter__body a,
+.about-stories a,
+.about-people__thanks a {
+  color: inherit;
+  border-bottom: 1px solid #c6a46b;
+  text-decoration: none;
+}
+
+.about-people,
+.about-era__visual {
+  min-width: 0;
+  max-width: 100%;
+}
+
+.about-people {
+  margin-top: clamp(3rem, 6vw, 4.5rem);
+  padding-top: 4.5rem;
+  text-align: left;
+}
+
+.about-people__head,
+.about-strip__nav {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.about-people__nav,
+.about-strip__nav {
+  display: flex;
+  gap: 0.55rem;
+  margin: 0;
+  color: #8d6a38;
+  font-size: 0.6875rem;
+  font-weight: 500;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+}
+
+.about-people__nav button,
+.about-strip__nav button {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+  letter-spacing: inherit;
+  text-transform: inherit;
+  cursor: pointer;
+}
+
+.about-people__nav button:focus-visible,
+.about-strip__nav button:focus-visible,
+.about-path__years a:focus-visible {
+  outline: 2px solid #8d6a38;
+  outline-offset: 3px;
+}
+
+.about-people__track,
+.about-strip {
+  display: flex;
+  gap: 0.85rem;
+  margin: 0;
+  padding: 0 0 0.5rem;
+  overflow-x: auto;
+  list-style: none;
+  scroll-snap-type: x mandatory;
+}
+
+.about-people__track li {
+  flex: 0 0 clamp(7rem, 14vw, 10rem);
+  scroll-snap-align: start;
+}
+
+.about-people__track img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+  object-position: center top;
+}
+
+.about-people__track figcaption {
+  margin-top: 0.7rem;
+}
+
+.about-people__track strong {
+  display: block;
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: 1.15rem;
+  font-style: italic;
+  font-weight: 400;
+}
+
+.about-people__track span {
+  display: block;
+  margin-top: 0.2rem;
+  color: #8d6a38;
+  font-size: 0.625rem;
+  font-weight: 500;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.about-people__thanks {
+  max-width: 40rem;
+  margin: 2.25rem auto 0;
+  color: #3a3934;
+  font-weight: 300;
+  line-height: 1.65;
+  text-align: center;
+}
+
+.about-people__names {
+  margin-top: 1rem;
+  font-size: 0.95rem;
+}
+
+.about-path {
+  margin-top: clamp(3rem, 8vw, 5rem);
+  background: #e8e0d4;
+  border-top: 1px solid rgba(198, 164, 107, 0.28);
+}
+
+.about-path__head {
+  padding-top: clamp(3.5rem, 8vw, 5.5rem);
+  padding-bottom: clamp(2.5rem, 5vw, 4rem);
+}
+
+.about-path__head h2 {
+  margin: 0.75rem 0 1.5rem;
+  font-size: clamp(2.4rem, 5.5vw, 3.75rem);
+}
+
+.about-path__years {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem 1.35rem;
+  font-size: 0.6875rem;
+  font-weight: 500;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+}
+
+.about-path__years a {
+  color: #8d6a38;
+  text-decoration: none;
+  border-bottom: 1px solid transparent;
+}
+
+.about-path__years a:hover {
+  border-bottom-color: #8d6a38;
+}
+
+.about-path__spine {
+  position: relative;
+}
+
+.about-path__line {
+  position: absolute;
+  top: 0;
+  bottom: 3rem;
+  left: max(1.5rem, env(safe-area-inset-left));
+  width: 1px;
+  background: linear-gradient(to bottom, #c6a46b, rgba(198, 164, 107, 0.28) 85%, transparent);
+}
+
+.about-era {
+  position: relative;
+  padding: clamp(3.5rem, 7vw, 6rem) 0 clamp(3.5rem, 7vw, 6rem) clamp(1.75rem, 3.5vw, 2.75rem);
+  scroll-margin-top: 1.5rem;
+}
+
+.about-era:nth-of-type(even) {
+  background: #fbfaf6;
+  box-shadow: -50vw 0 0 0 #fbfaf6, 50vw 0 0 0 #fbfaf6;
+}
+
+.about-era__spread {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: clamp(2rem, 5vw, 4.5rem);
+  align-items: start;
+}
+
+.about-era__spread.is-copy {
+  grid-template-columns: minmax(0, 36rem);
+}
+
+.about-era__year {
+  margin: 0;
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: clamp(3.4rem, 8vw, 6rem);
+  font-weight: 300;
+  line-height: 0.84;
+}
+
+.about-era__copy h3 {
+  margin: 1rem 0 0.85rem;
+  font-size: clamp(1.65rem, 3vw, 2.15rem);
+  font-style: italic;
+  font-weight: 400;
+}
+
+.about-era__dek {
+  max-width: 24rem;
+  margin: 0 0 1.5rem;
+  color: #3a3934;
+  font-weight: 300;
+  line-height: 1.6;
+}
+
+.about-stories {
+  display: grid;
+  gap: 1.5rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.about-stories li {
+  display: grid;
+  grid-template-columns: 2.1rem minmax(0, 1fr);
+  gap: 0.85rem 1rem;
+  padding-top: 1rem;
+  border-top: 1px solid rgba(198, 164, 107, 0.35);
+}
+
+.about-stories li:first-child {
+  padding-top: 0;
+  border-top: 0;
+}
+
+.about-stories li > span {
+  padding-top: 0.35rem;
+  color: #c6a46b;
+  font-size: 0.625rem;
+  font-weight: 500;
+  letter-spacing: 0.16em;
+}
+
+.about-stories strong {
+  display: block;
+  margin-bottom: 0.35rem;
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: 1.2rem;
+  font-style: italic;
+  font-weight: 400;
+}
+
+.about-stories p {
+  margin: 0;
+  color: #3a3934;
+  font-size: 0.92rem;
+  font-weight: 300;
+  line-height: 1.55;
+}
+
+.about-strip {
+  gap: 0;
+}
+
+.about-strip li {
+  flex: 0 0 100%;
+  width: 100%;
+  min-width: 0;
+  scroll-snap-align: start;
+}
+
+.about-strip img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+}
+
+.about-strip p {
+  margin: 0.9rem 0 0;
+  padding-top: 0.85rem;
+  border-top: 1px solid rgba(198, 164, 107, 0.35);
+  color: #8a857c;
+  font-size: 0.6875rem;
+  font-weight: 500;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.about-now {
+  background: #080808;
+  color: #fbfaf6;
+  padding-block: clamp(3.5rem, 8vw, 6rem);
+}
+
+.about-now__spread {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: clamp(2rem, 5vw, 4rem);
+  align-items: stretch;
+}
+
+.about-now .about-era__year,
+.about-now h3,
+.about-now .about-stories strong {
+  color: #fbfaf6;
+}
+
+.about-now .about-era__dek,
+.about-now .about-stories p {
+  color: rgba(251, 250, 246, 0.72);
+}
+
+.about-now .about-stories li {
+  border-top-color: rgba(198, 164, 107, 0.28);
+}
+
+.about-now__film {
+  min-height: 16rem;
+  overflow: hidden;
+  background: #111111;
+}
+
+.about-now__film video,
+.about-future__reel video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.about-future {
+  position: relative;
+  display: flex;
+  align-items: center;
+  min-height: min(38rem, 92vh);
+  overflow: hidden;
+  color: #fbfaf6;
+  scroll-margin-top: 1.5rem;
+}
+
+.about-future__reel,
+.about-future__veil {
+  position: absolute;
+  inset: 0;
+}
+
+.about-future__reel {
+  background: #111111;
+}
+
+.about-future__veil {
+  background: linear-gradient(to right, rgba(8, 8, 8, 0.9), rgba(8, 8, 8, 0.76) 42%, rgba(8, 8, 8, 0.62));
+}
+
+.about-future__copy {
+  position: relative;
+  z-index: 1;
+  max-width: 40rem;
+  padding-block: clamp(3.5rem, 8vw, 6.5rem);
+}
+
+.about-future__copy .eyebrow,
+.about-criteria .eyebrow {
+  color: #c6a46b;
+}
+
+.about-future__copy h2,
+.about-criteria h2 {
+  color: #fbfaf6;
+}
+
+.about-future__copy p,
+.about-criteria p {
+  color: rgba(251, 250, 246, 0.78);
+  font-weight: 300;
+  line-height: 1.7;
+}
+
+.about-future__copy p + p,
+.about-criteria p + p {
+  margin-top: 1.25rem;
+}
+
+.about-criteria {
+  background: #080808;
+  padding-block: clamp(3.5rem, 8vw, 6.5rem);
+}
+
+.ebd-about .invite {
+  padding-bottom: 4rem;
+}
+
+@media (max-width: 860px) {
+  .about-hero,
+  .about-era__spread,
+  .about-now__spread {
+    grid-template-columns: 1fr;
+  }
+
+  .about-hero {
+    grid-template-areas: 'intro' 'plate' 'lede';
+    padding-top: 2.25rem;
+  }
+
+  .about-chapter {
+    padding-top: 2.5rem;
+  }
+
+  .about-era {
+    padding: 2.25rem 0 2.5rem 1.25rem;
+  }
+
+  .about-future {
+    min-height: 28rem;
+  }
+
+  .about-future__veil {
+    background: linear-gradient(to bottom, rgba(8, 8, 8, 0.9), rgba(8, 8, 8, 0.72));
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .about-future__reel,
+  .about-now__film {
+    display: none;
+  }
+
+  .about-future,
+  .about-now__film {
+    background: #080808;
+  }
+}

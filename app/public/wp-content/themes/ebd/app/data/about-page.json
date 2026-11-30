@@ -1,0 +1,447 @@
+{
+  "hero": {
+    "file": "hero-gift.png",
+    "alt": "Last Minute Ethical Gift Experiences: a magazine spread and a gift card with Roberta Lee",
+    "src": "https://ethicalbranddirectory.com/wp-content/uploads/2026/09/hero-gift.png"
+  },
+  "eras": [
+    {
+      "id": "year-2016",
+      "year": "2016 / 2017",
+      "hed": "The beginning",
+      "dek": "A private list for clients evolves into a public directory after demand from conscious consumers and brands grows. The A-Z Ethical Brand Directory goes live.",
+      "now": false,
+      "stories": [
+        {
+          "n": "01",
+          "title": "A curated list of approved brands",
+          "html": "Roberta Lee starts searching for ethical fashion in early 2016, trips to Germany, Lisbon, France looking for clothes that actually look good, clothes she would wear and recommend to her clients. The A-Z spreadsheet is born."
+        },
+        {
+          "n": "02",
+          "title": "The first directory",
+          "html": "Client questions keep coming. The spreadsheet feels like gatekeeping, so work begins on a public directory so more people can discover beautiful brands that care."
+        },
+        {
+          "n": "03",
+          "title": "The A-Z goes live",
+          "html": "With help from many small businesses volunteering their time, the beta A-Z launches via Roberta Style Lee. The website generates too much traffic, and we realise it might need a home of its own."
+        },
+        {
+          "n": "04",
+          "title": "First London community event",
+          "html": "Demand grows, and the first London and live-streamed networking event and panel launches at the Business Design Centre. Kindly sponsored by Green Story and BDC Works, panel supported by fashion journalist Bel Jacobs."
+        },
+        {
+          "n": "05",
+          "title": "Conscious Christmas Showcase",
+          "html": "Directory members show off their brands and set up mini stalls ahead of Christmas. Community, peer-to-peer support, and momentum build."
+        },
+        {
+          "n": "06",
+          "title": "A home of its own",
+          "html": "At last, EBD moves to its own domain – ethicalbranddirectory.com goes live. Ethical Brand Directory begins to have its own identity."
+        }
+      ],
+      "images": [
+        {
+          "file": "ethical-brand-directory-2017-london-community-event-networking.jpg",
+          "alt": "Launch event at the Business Design Centre, London",
+          "src": "https://ethicalbranddirectory.com/wp-content/uploads/2026/09/ethical-brand-directory-2017-london-community-event-networking.jpg",
+          "caption": "Launch Event | Business Design Centre, London, 2017"
+        },
+        {
+          "file": "ethical-brand-directory-2017-london-community-event-roberta-lee-speaking.jpg",
+          "alt": "Roberta Lee speaking at the launch event, Business Design Centre",
+          "src": "https://ethicalbranddirectory.com/wp-content/uploads/2026/09/ethical-brand-directory-2017-london-community-event-roberta-lee-speaking.jpg",
+          "caption": "Launch Event | Business Design Centre, London, 2017"
+        },
+        {
+          "file": "ethical-brand-directory-2017-conscious-christmas-showcase-panel.jpg",
+          "alt": "Conscious Christmas Showcase and panel, Business Design Centre",
+          "src": "https://ethicalbranddirectory.com/wp-content/uploads/2026/09/ethical-brand-directory-2017-conscious-christmas-showcase-panel.jpg",
+          "caption": "Conscious Christmas Showcase + Panel | Business Design Centre, London, 2017"
+        }
+      ],
+      "video": ""
+    },
+    {
+      "id": "year-2018",
+      "year": "2018",
+      "hed": "Community builds…",
+      "dek": "Volunteers join, we host our first Going Green summit, and we turn one.",
+      "now": false,
+      "stories": [
+        {
+          "n": "01",
+          "title": "Volunteer programme",
+          "html": "We begin to attract a vast range of people who believe in the vision and want to support our work, and the team starts to grow."
+        },
+        {
+          "n": "02",
+          "title": "First Going Green Online Summit",
+          "html": "We begin to realise we have some influence, and take the opportunity to create a global conference – learning from changemakers across the UK, US and Canada, all sharing their tips and stories about how to go green in business and in life."
+        },
+        {
+          "n": "03",
+          "title": "First birthday & EBD Showcase",
+          "html": "A partnership with Future Planet. EBD brands create a showcase for guests to explore their products, ask questions and feel the quality for themselves. Roberta speaks on the Future Planet panel alongside Safia Minney, Utami Giles and others."
+        }
+      ],
+      "images": [
+        {
+          "file": "ethical-brand-directory-2018-first-birthday-cake.jpg",
+          "alt": "Roberta Lee cutting the first birthday cake, in black dungarees and a stripey top",
+          "src": "https://ethicalbranddirectory.com/wp-content/uploads/2026/09/ethical-brand-directory-2018-first-birthday-cake.jpg",
+          "caption": "First Birthday & EBD Showcase | Future Planet London 2018"
+        },
+        {
+          "file": "ethical-brand-directory-2018-first-birthday-panel.jpg",
+          "alt": "Roberta Lee speaking on the first birthday panel with a microphone",
+          "src": "https://ethicalbranddirectory.com/wp-content/uploads/2026/09/ethical-brand-directory-2018-first-birthday-panel.jpg",
+          "caption": "First Birthday & EBD Showcase | Future Planet London 2018"
+        }
+      ],
+      "video": ""
+    },
+    {
+      "id": "year-2019",
+      "year": "2019",
+      "hed": "Our full ambition takes shape",
+      "dek": "Internships, a second summit, Mahiki, City pop-ups, and Spirit of Christmas.",
+      "now": false,
+      "stories": [
+        {
+          "n": "01",
+          "title": "Internship programme",
+          "html": "Remote internships open up for people drawn to sustainability and fashion. More than thirty young people come through over the years."
+        },
+        {
+          "n": "02",
+          "title": "Second Going Green Online Summit",
+          "html": "After the first Going Green Summit, we do it again. Roberta hosts, joined by speakers including Benita Matofska, Dr Rob Wylie, Dan Pontarlier, Sian Conway and Bel Jacobs. The internship and volunteer crew help host from Roberta’s North London flat."
+        },
+        {
+          "n": "03",
+          "title": "Second Birthday Party & Future of Fashion Panel",
+          "html": "A full house at Mahiki, and a panel on the future of fashion — Roberta moderating Jennie Holloway of Fashion Enter, Utami Giles and Steve Woody. That night we also unveil the rebuilt site, phase 1, with Steve, volunteers and interns making it happen."
+        },
+        {
+          "n": "04",
+          "title": "Corporate pop-ups",
+          "html": "We take EBD to the City, showcasing our brands to office workers – handbags, kaftans, T-shirts, jewellery and more. A range that’s anything but “hippy.”"
+        },
+        {
+          "n": "05",
+          "title": "Spirit of Christmas",
+          "html": "We secure 30 sq m of space for our first EBD pop-up boutique, putting sustainable, ethically made products in front of 55,000 people. Sponsored by Bulb, with Roberta curating the showcase. <a href=\"https://www.youtube.com/watch?v=U8HjKRpiLbE\">Watch Spirit of Christmas on YouTube</a>. A true team effort — especially Char from Belo.",
+          "titleHref": "https://www.youtube.com/watch?v=U8HjKRpiLbE"
+        }
+      ],
+      "images": [
+        {
+          "file": "ethical-brand-directory-mahiki-london-party-02.jpg",
+          "alt": "Two guests in evening dress at Mahiki",
+          "src": "https://ethicalbranddirectory.com/wp-content/uploads/2026/09/ethical-brand-directory-mahiki-london-party-02.jpg",
+          "caption": "Second Birthday Party & Future of Fashion Panel | Mahiki London 2019"
+        },
+        {
+          "file": "ethical-brand-directory-mahiki-london-party-05.jpg",
+          "alt": "Four guests in evening dress at the Mahiki panel",
+          "src": "https://ethicalbranddirectory.com/wp-content/uploads/2026/09/ethical-brand-directory-mahiki-london-party-05.jpg",
+          "caption": "Second Birthday Party & Future of Fashion Panel | Mahiki London 2019"
+        },
+        {
+          "file": "ethical-brand-directory-mahiki-london-birthday-party.jpg",
+          "alt": "Guests dressed up at Mahiki, standing together with hands on hips",
+          "src": "https://ethicalbranddirectory.com/wp-content/uploads/2026/09/ethical-brand-directory-mahiki-london-birthday-party.jpg",
+          "caption": "Second Birthday Party & Future of Fashion Panel | Mahiki London 2019"
+        },
+        {
+          "file": "hero-left.jpg",
+          "alt": "Roberta Lee with the EBD birthday cake and real flowers at Mahiki",
+          "src": "https://ethicalbranddirectory.com/wp-content/uploads/2026/09/hero-left.jpg",
+          "caption": "Second Birthday Party & Future of Fashion Panel | Mahiki London 2019"
+        },
+        {
+          "file": "ethical-brand-directory-mahiki-london-party-06.jpg",
+          "alt": "Guests at Mahiki holding a Sustainable Style sign",
+          "src": "https://ethicalbranddirectory.com/wp-content/uploads/2026/09/ethical-brand-directory-mahiki-london-party-06.jpg",
+          "caption": "Second Birthday Party & Future of Fashion Panel | Mahiki London 2019"
+        },
+        {
+          "file": "ethical-brand-directory-mahiki-london-party-07.jpg",
+          "alt": "Guests at Mahiki holding an #EBDFan sign",
+          "src": "https://ethicalbranddirectory.com/wp-content/uploads/2026/09/ethical-brand-directory-mahiki-london-party-07.jpg",
+          "caption": "Second Birthday Party & Future of Fashion Panel | Mahiki London 2019"
+        }
+      ],
+      "video": ""
+    },
+    {
+      "id": "year-2020",
+      "year": "2020",
+      "hed": "Pressure and growth",
+      "dek": "Covid hits. All our planned pop-ups are cancelled. Fashion Revolution Week. We launch webinars. Join London & Partners. And start pitching as a bigger commercial model starts to take shape.",
+      "now": false,
+      "stories": [
+        {
+          "n": "01",
+          "title": "Fashion Revolution Week",
+          "html": "EBD sponsors Ethical Brands for Fashion Revolution, with Roberta helping organise and host. <a href=\"https://youtu.be/6Tx8s5dorac\">Watch We are Stronger Together on YouTube</a>."
+        },
+        {
+          "n": "02",
+          "title": "Third birthday hosted online",
+          "html": "Due to covid we pivot to everything online. Our community create a Meet the Family Stronger Together video <a href=\"https://youtu.be/fQQgBneSu5c\">on YouTube</a> and we announce the launch of our boutique. We introduce our Pitch to Win process for brands looking for annual membership and coaching. And finish the evening with an online afterparty with a DJ."
+        },
+        {
+          "n": "03",
+          "title": "Supporting small businesses",
+          "html": "A webinar series with more than twelve expert speakers."
+        },
+        {
+          "n": "04",
+          "title": "London & Partners accelerator",
+          "html": "Roberta Lee and Roshni Durve join the summer 2020 cohort."
+        },
+        {
+          "n": "05",
+          "title": "A commercial remodel",
+          "html": "EBD looks at becoming commercially sustainable, not only not-for-profit."
+        },
+        {
+          "n": "06",
+          "title": "Key Stage Ventures",
+          "html": "KSV approaches with a hybrid-investment offer."
+        },
+        {
+          "n": "07",
+          "title": "Ethical Brand Network",
+          "html": "Three divisions: Directory, Boutique, Academy."
+        }
+      ],
+      "images": [
+        {
+          "file": "ethical-brand-directory-2020-third-birthday-online.jpg",
+          "alt": "Ethical Brand Directory third birthday, hosted online, 17 July 2020",
+          "src": "https://ethicalbranddirectory.com/wp-content/uploads/2026/09/ethical-brand-directory-2020-third-birthday-online.jpg"
+        }
+      ],
+      "video": ""
+    },
+    {
+      "id": "year-2021",
+      "year": "2021–22",
+      "hed": "The pause",
+      "dek": "The investment chapter closes. The boutique is retired. We come back to why EBD started.",
+      "now": false,
+      "stories": [
+        {
+          "n": "01",
+          "title": "The KSV chapter closes",
+          "html": "The agreement is exited. Development is paused."
+        },
+        {
+          "n": "02",
+          "title": "Back to the reason",
+          "html": "Ethical Brand Boutique is decommissioned. The focus returns to the directory, and to supporting brands with something true to say."
+        }
+      ],
+      "images": [],
+      "video": ""
+    },
+    {
+      "id": "year-2023",
+      "year": "2023–25",
+      "hed": "We go big on PR & Promotion",
+      "dek": "London Fashion Week. Rankin. Zebedee. Channel 4. The EBD brands on a runway, brands featured by Roberta in editorials and for national television.",
+      "now": false,
+      "stories": [
+        {
+          "n": "01",
+          "title": "London Fashion Week",
+          "html": "Five EBD brands on the catwalk at London Represents."
+        },
+        {
+          "n": "02",
+          "title": "Rankin",
+          "html": "EBD brands selected for an exclusive shoot with Rankin."
+        },
+        {
+          "n": "03",
+          "title": "EBD x Zebedee",
+          "html": "Show the Love. An editorial with Zebedee Talent, shot in East London."
+        },
+        {
+          "n": "04",
+          "title": "Channel 4",
+          "html": "EBD brands on New Model Army."
+        },
+        {
+          "n": "05",
+          "title": "Kelsi Brookes",
+          "html": "An exclusive interview, and photographs in an EBD brand."
+        },
+        {
+          "n": "06",
+          "title": "Stronger together",
+          "html": "Roberta returns to coaching, PR, communications and connections for EBD brands."
+        }
+      ],
+      "images": [
+        {
+          "file": "ethical-brand-directory-london-fashion-week-cast.jpg",
+          "alt": "EBD models at London Fashion Week, including Ellie Goldstein in red",
+          "src": "https://ethicalbranddirectory.com/wp-content/uploads/2026/09/ethical-brand-directory-london-fashion-week-cast.jpg",
+          "caption": "London Fashion Week"
+        },
+        {
+          "file": "ethical-brand-directory-london-fashion-week-roberta-lineup.jpg",
+          "alt": "Roberta Lee backstage at London Represents with the Ethical Brand Directory lineup",
+          "src": "https://ethicalbranddirectory.com/wp-content/uploads/2026/09/ethical-brand-directory-london-fashion-week-roberta-lineup.jpg",
+          "caption": "London Fashion Week"
+        },
+        {
+          "file": "ethical-brand-directory-london-fashion-week-sanyukta-ruby.jpg",
+          "alt": "Roberta Lee styling Sanyukta Shrestha on model Ruby backstage at London Fashion Week",
+          "src": "https://ethicalbranddirectory.com/wp-content/uploads/2026/09/ethical-brand-directory-london-fashion-week-sanyukta-ruby.jpg",
+          "caption": "London Fashion Week"
+        },
+        {
+          "file": "ethical-brand-directory-london-fashion-week-ruby-christelle-alex.jpg",
+          "alt": "Roberta Lee with models Ruby, Christelle and Alex B backstage at London Fashion Week",
+          "src": "https://ethicalbranddirectory.com/wp-content/uploads/2026/09/ethical-brand-directory-london-fashion-week-ruby-christelle-alex.jpg",
+          "caption": "London Fashion Week"
+        },
+        {
+          "file": "ethical-brand-directory-zebedee-talent-ellie-goldstein-catwalk.jpg",
+          "alt": "Ellie Goldstein on the catwalk in a red dress",
+          "src": "https://ethicalbranddirectory.com/wp-content/uploads/2026/09/ethical-brand-directory-zebedee-talent-ellie-goldstein-catwalk.jpg",
+          "caption": "EBD x Zebedee"
+        }
+      ],
+      "video": ""
+    },
+    {
+      "id": "year-2026",
+      "year": "2026",
+      "hed": "The evolution",
+      "dek": "EBD evolves into a luxury editorial magazine, showcasing luxury that embraces sustainability and ethical practice as the standard. We prepare for the next wave of talent as we begin to structure Creative Futures – work placements and training for the next generation of sustainable fashion changemakers. More to be revealed about our partners soon…",
+      "now": true,
+      "stories": [
+        {
+          "n": "01",
+          "title": "The Magazine",
+          "html": "A luxury editorial, backed by Ethical Brand Directory. Curated by Roberta Lee – a look at sustainable luxury through a refined lens, challenging what we've accepted and suggesting something new."
+        },
+        {
+          "n": "02",
+          "title": "Creative Futures",
+          "html": "Building partnerships with other organisations committed to breaking down barriers – helping young people contribute to real industry experience and involvement in projects that make a difference."
+        },
+        {
+          "n": "03",
+          "title": "Get involved",
+          "html": "A new chapter for EBD. We're looking for sponsorship and long-term partnerships, and will offer selected luxury brands advertorial features in the new magazine."
+        }
+      ],
+      "images": [],
+      "video": "https://ethicalbranddirectory.com/wp-content/uploads/2026/09/ebd-2026-36-41.mp4"
+    }
+  ],
+  "people": [
+    {
+      "name": "Roberta Lee",
+      "role": "Founder",
+      "alt": "Roberta Lee, Founder",
+      "file": "ethical-brand-directory-team-roberta-lee.jpg",
+      "src": "https://ethicalbranddirectory.com/wp-content/uploads/2026/09/ethical-brand-directory-team-roberta-lee.jpg"
+    },
+    {
+      "name": "Penelope Lee",
+      "role": "Team Mascot",
+      "alt": "Penelope Lee, Team Mascot",
+      "file": "ethical-brand-directory-team-penelope.jpg",
+      "src": "https://ethicalbranddirectory.com/wp-content/uploads/2026/09/ethical-brand-directory-team-penelope.jpg"
+    },
+    {
+      "name": "Rob Wylie",
+      "role": "Trusted Advisor",
+      "alt": "Rob Wylie, Trusted Advisor",
+      "file": "ethical-brand-directory-team-rob-wylie.jpg",
+      "src": "https://ethicalbranddirectory.com/wp-content/uploads/2026/09/ethical-brand-directory-team-rob-wylie.jpg"
+    },
+    {
+      "name": "Steve Woody",
+      "role": "Tech Sponsor",
+      "alt": "Steve Woody, Tech Sponsor",
+      "file": "ethical-brand-directory-team-steve-woody.jpg",
+      "src": "https://ethicalbranddirectory.com/wp-content/uploads/2026/09/ethical-brand-directory-team-steve-woody.jpg"
+    },
+    {
+      "name": "Darko Dimitrovski",
+      "role": "Tech & Research",
+      "alt": "Darko Dimitrovski, Tech & Research",
+      "file": "ethical-brand-directory-team-darko.jpg",
+      "src": "https://ethicalbranddirectory.com/wp-content/uploads/2026/09/ethical-brand-directory-team-darko.jpg"
+    },
+    {
+      "name": "Rachel Jagusch",
+      "role": "Volunteer",
+      "alt": "Rachel Jagusch, Volunteer",
+      "file": "ethical-brand-directory-team-rachel-jagusch.jpg",
+      "src": "https://ethicalbranddirectory.com/wp-content/uploads/2026/09/ethical-brand-directory-team-rachel-jagusch.jpg"
+    },
+    {
+      "name": "Laura Zabo",
+      "role": "Volunteer",
+      "alt": "Laura Zabo, Volunteer",
+      "file": "ethical-brand-directory-team-laura-zabo.jpg",
+      "src": "https://ethicalbranddirectory.com/wp-content/uploads/2026/09/ethical-brand-directory-team-laura-zabo.jpg"
+    },
+    {
+      "name": "Lydia Mills",
+      "role": "Volunteer",
+      "alt": "Lydia Mills, Volunteer",
+      "file": "ethical-brand-directory-team-lydia-mills.jpg",
+      "src": "https://ethicalbranddirectory.com/wp-content/uploads/2026/09/ethical-brand-directory-team-lydia-mills.jpg"
+    },
+    {
+      "name": "Alessia Cesana",
+      "role": "Volunteer",
+      "alt": "Alessia Cesana, Volunteer",
+      "file": "ethical-brand-directory-team-alessia.jpg",
+      "src": "https://ethicalbranddirectory.com/wp-content/uploads/2026/09/ethical-brand-directory-team-alessia.jpg"
+    },
+    {
+      "name": "Andrea Fabiola",
+      "role": "Volunteer",
+      "alt": "Andrea Fabiola, Volunteer",
+      "file": "ethical-brand-directory-team-andrea.png",
+      "src": "https://ethicalbranddirectory.com/wp-content/uploads/2026/09/ethical-brand-directory-team-andrea.png"
+    },
+    {
+      "name": "Christine Mhando",
+      "role": "Volunteer",
+      "alt": "Christine Mhando, Volunteer",
+      "file": "ethical-brand-directory-team-christine.jpg",
+      "src": "https://ethicalbranddirectory.com/wp-content/uploads/2026/09/ethical-brand-directory-team-christine.jpg"
+    },
+    {
+      "name": "Delphine Williot",
+      "role": "Intern",
+      "alt": "Delphine Williot, Intern",
+      "file": "ethical-brand-directory-intern-delphine.jpg",
+      "src": "https://ethicalbranddirectory.com/wp-content/uploads/2026/09/ethical-brand-directory-intern-delphine.jpg"
+    },
+    {
+      "name": "Amelie Jannoe",
+      "role": "Intern",
+      "alt": "Amelie Jannoe, Intern",
+      "file": "ethical-brand-directory-intern-amelie.jpg",
+      "src": "https://ethicalbranddirectory.com/wp-content/uploads/2026/09/ethical-brand-directory-intern-amelie.jpg"
+    }
+  ],
+  "thanks": "Lara Gill, Molly Vaid, Evie Hooper, Catalina Jurat, Paola Carceles, Irene Fogale, Vanessa Havell, Utami Giles, Besma Whayeb, Vicky Smith, Daniela Degrassi, Naomi Charlotte, Abbie Clarke, Ikra Uddin, Grazia Miano, Laura Sciascia, Jodie Citroen, Isabella Tresadern, Barbora Karbánková, Dayna Welch, Khadijat Opeloyeru, Cathy Phair, Ines Careno, Lauren Timms, Lorna Fagan, Saja Elmishri, João Pereira, Saskia Patel, Doria Bae, Tatum Diamond, Char Bingham, Jason Lear, Dan Pontarlier, Bel Jacobs, Kerry Bannigan, Olivia Pinnock, Akhil Sivanandan"
+}

@@ -427,6 +427,17 @@ document.addEventListener('alpine:init', () => {
       }
     },
   }));
+
+  Alpine.data('aboutTrack', () => ({
+    scroll(dir) {
+      const track = this.$refs.track;
+      if (! track) return;
+      const card = track.querySelector(':scope > *');
+      const amount = card ? card.getBoundingClientRect().width + 16 : track.clientWidth;
+      const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      track.scrollBy({ left: dir * amount, behavior: reduce ? 'auto' : 'smooth' });
+    },
+  }));
 });
 
 Alpine.start();

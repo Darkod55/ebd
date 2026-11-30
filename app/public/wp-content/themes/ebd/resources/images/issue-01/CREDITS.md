@@ -57,6 +57,10 @@ Supplied by the client, resized here. Not Unsplash.
 
 Advertisers in `app/issues/ads.php` (Maison Aurelle, Sable Route, Halden & Co., Vesper Atelier, Brancaster House, Lumen Press) are fictional.
 
+## About page
+
+Photographs and the short 2026 film on the about page are the pictures published at https://ethicalbranddirectory.com/about/. They are the directory’s own photographs of its team and events, saved in `resources/images/about/`. `resources/video/ebd-2026.mp4` is the 2026 film from the same page. The future chapter reuses the homepage hero film.
+
 ## Blog sample
 
 The local sample post “Fashion & Beauty Certifications” uses a Pexels photograph as its featured image. The Journal sample posts, and the related cards, reuse the Issue 01 placeholders already listed above. No new photograph was downloaded for those cards.
