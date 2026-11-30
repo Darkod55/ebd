@@ -59,7 +59,7 @@ Advertisers in `app/issues/ads.php` (Maison Aurelle, Sable Route, Halden & Co., 
 
 ## Blog sample
 
-The local sample post “Fashion & Beauty Certifications” uses a Pexels photograph as its featured image. Related sample cards reuse Issue 01 placeholders already listed above.
+The local sample post “Fashion & Beauty Certifications” uses a Pexels photograph as its featured image. The Journal sample posts, and the related cards, reuse the Issue 01 placeholders already listed above. No new photograph was downloaded for those cards.
 
 | File | Source |
 | --- | --- |

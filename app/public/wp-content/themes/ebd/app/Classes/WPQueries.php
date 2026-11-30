@@ -52,8 +52,8 @@ if (!class_exists('App\WPQueries\WPQueries')) {
 //                        $this->preTaxonomy($query);
 //                    }
 
-                    if (is_home()) { // posts page
-                        $this->preArchivePages($query);
+                    if ($query->is_home() || $query->is_category()) {
+                        $this->preBlogIndex($query);
                     }
 
                     if (is_search()) {
@@ -107,8 +107,15 @@ if (!class_exists('App\WPQueries\WPQueries')) {
          *
          * @param $query
          */
-        private function preBlogArchivePage($query)
+        /**
+         * Blog index and category archives: 12 posts, with found rows for pagination.
+         *
+         * @param \WP_Query $query
+         */
+        private function preBlogIndex($query)
         {
+            $query->set('posts_per_page', 12);
+            $query->set('no_found_rows', false);
         }
 
         /**
