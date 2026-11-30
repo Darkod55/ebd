@@ -4,17 +4,18 @@
 @extends('layouts.app-wide')
 
 @section('content')
-  <section class="p-clamp-xl bg-secondary text-white bs-block">
-    <div class="container">
+  <header class="post-hero journal-hero is-fallback">
+    <div class="post-hero__inner px-clamp">
+      <p class="legal-kicker">Legal</p>
       <h1>{!! get_the_title() !!}</h1>
     </div>
-  </section>
-  <section class="p-clamp-xl">
-    <div class="container">
-      <div class="mw-1000">
-        {!! the_content() !!}
+  </header>
+
+  <article class="legal-doc py-clamp-xl">
+    <div class="container px-clamp">
+      <div class="legal-doc__body e-content">
+        @php(the_content())
       </div>
     </div>
-  </section>
+  </article>
 @endsection
-
