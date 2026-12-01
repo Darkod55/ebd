@@ -47,20 +47,22 @@ Edit values here. Agent maps each key → `variables.css` `@theme static`.
 # Colours → --color-{name}
 # Sources: homepage editorial :root on ethicalbranddirectory.com (20 Nov 2026),
 # except tertiary / tertiary-light (see the table under this block).
-primary: #c6a46b
-primary-dark: #8d6a38
-secondary: #111111
-tertiary: #f598a4
-tertiary-light: #e8c6c4
-gray: #f6f3ec
-light: #e8e0d4
-line: #e8e0d4
-line-strong: #8a857c
-body: #111111
-muted: #8a857c
-on-dark: #fbfaf6
-white: #fbfaf6
-black: #080808
+# EBD Magazine brand guidelines (1 Dec 2026 PDF).
+# Directory stays light: ivory and white, burgundy as the accent.
+primary: #4A0718
+primary-dark: #4A0718
+secondary: #211F20
+tertiary: #D8CEC1
+tertiary-light: #F2EEE6
+gray: #F2EEE6
+light: #D8CEC1
+line: #D8CEC1
+line-strong: #A58C82
+body: #211F20
+muted: #A58C82
+on-dark: #FFFFFF
+white: #FFFFFF
+black: #211F20
 
 # Section spacing → --spacing-clamp-*
 spacing-clamp-inline: 24px

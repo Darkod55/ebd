@@ -7,25 +7,13 @@
 
 @php
   $about = \App\AboutPage::data();
-  $aboutUrl = home_url('/about/');
-  $contact = \App\DemoCatalog::url('contact');
   $film = get_theme_file_uri('resources/video/ebd-hero.mp4');
   $film2026 = get_theme_file_uri('resources/video/ebd-2026.mp4');
 @endphp
 
 @section('content')
   <div class="ebd-holding paper ebd-about">
-    <header class="masthead ebd-frame">
-      <a class="brand" href="{{ home_url('/') }}" aria-label="Ethical Brand Directory">
-        <x-ebd-logo variant="dark" />
-      </a>
-      <nav aria-label="Primary">
-        <a href="{{ $aboutUrl }}#legacy" class="is-current">Legacy</a>
-        <a href="{{ $aboutUrl }}#past">Past</a>
-        <a href="{{ $aboutUrl }}#future">Future</a>
-        <a href="{{ $contact }}">Contact</a>
-      </nav>
-    </header>
+    @include('partials.site-bar')
 
     <main id="main">
       <section class="about-hero ebd-frame">

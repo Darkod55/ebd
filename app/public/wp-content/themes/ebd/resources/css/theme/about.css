@@ -4,15 +4,15 @@
 .ebd-about {
   overflow-x: clip;
   background: #f6f3ec;
-  color: #111111;
+  color: #211f20;
 }
 
 .ebd-about .ebd-logo {
-  color: #111111;
+  color: #211f20;
 }
 
 .ebd-about .masthead {
-  border-bottom: 1px solid rgba(198, 164, 107, 0.28);
+  border-bottom: 1px solid rgba(74, 7, 24, 0.18);
 }
 
 .ebd-about .masthead nav a {
@@ -22,12 +22,12 @@
 .ebd-about .masthead nav a.is-current,
 .ebd-about .masthead nav a:hover,
 .ebd-about .masthead nav a:focus-visible {
-  color: #111111;
+  color: #211f20;
 }
 
 .ebd-about .eyebrow {
   margin: 0;
-  color: #8d6a38;
+  color: #4a0718;
   font-size: 0.6875rem;
   font-weight: 500;
   letter-spacing: 0.28em;
@@ -40,7 +40,7 @@
   height: 1px;
   margin: 0;
   border: 0;
-  background: #c6a46b;
+  background: #4a0718;
 }
 
 .ebd-about h1,
@@ -55,7 +55,7 @@
 .ebd-about h1 {
   margin: 1rem 0;
   font-size: clamp(2.8rem, 7vw, 5.4rem);
-  color: #111111;
+  color: #211f20;
 }
 
 .ebd-about h1 em,
@@ -66,7 +66,7 @@
 .ebd-about h2 {
   margin: 1.75rem 0 2rem;
   font-size: clamp(2rem, 4vw, 3rem);
-  color: #111111;
+  color: #211f20;
 }
 
 .about-hero {
@@ -99,7 +99,7 @@
   grid-area: lede;
   max-width: 30rem;
   margin: 0 auto;
-  color: #3a3934;
+  color: #211f20;
   font-size: 1rem;
   font-weight: 300;
   line-height: 1.7;
@@ -109,7 +109,7 @@
 .about-hero__lede em {
   display: block;
   margin-top: 1rem;
-  color: #8d6a38;
+  color: #4a0718;
   font-family: 'Cormorant Garamond', Georgia, serif;
   font-size: 1.05em;
   font-style: italic;
@@ -134,7 +134,7 @@
 .about-chapter__body {
   max-width: 40rem;
   margin-inline: auto;
-  color: #3a3934;
+  color: #211f20;
   font-weight: 300;
   line-height: 1.7;
 }
@@ -147,7 +147,7 @@
 .about-stories a,
 .about-people__thanks a {
   color: inherit;
-  border-bottom: 1px solid #c6a46b;
+  border-bottom: 1px solid #4a0718;
   text-decoration: none;
 }
 
@@ -177,7 +177,7 @@
   display: flex;
   gap: 0.55rem;
   margin: 0;
-  color: #8d6a38;
+  color: #4a0718;
   font-size: 0.6875rem;
   font-weight: 500;
   letter-spacing: 0.22em;
@@ -200,7 +200,7 @@
 .about-people__nav button:focus-visible,
 .about-strip__nav button:focus-visible,
 .about-path__years a:focus-visible {
-  outline: 2px solid #8d6a38;
+  outline: 2px solid #4a0718;
   outline-offset: 3px;
 }
 
@@ -243,7 +243,7 @@
 .about-people__track span {
   display: block;
   margin-top: 0.2rem;
-  color: #8d6a38;
+  color: #4a0718;
   font-size: 0.625rem;
   font-weight: 500;
   letter-spacing: 0.16em;
@@ -253,7 +253,7 @@
 .about-people__thanks {
   max-width: 40rem;
   margin: 2.25rem auto 0;
-  color: #3a3934;
+  color: #211f20;
   font-weight: 300;
   line-height: 1.65;
   text-align: center;
@@ -266,8 +266,8 @@
 
 .about-path {
   margin-top: clamp(3rem, 8vw, 5rem);
-  background: #e8e0d4;
-  border-top: 1px solid rgba(198, 164, 107, 0.28);
+  background: #d8cec1;
+  border-top: 1px solid rgba(74, 7, 24, 0.18);
 }
 
 .about-path__head {
@@ -291,13 +291,13 @@
 }
 
 .about-path__years a {
-  color: #8d6a38;
+  color: #4a0718;
   text-decoration: none;
   border-bottom: 1px solid transparent;
 }
 
 .about-path__years a:hover {
-  border-bottom-color: #8d6a38;
+  border-bottom-color: #4a0718;
 }
 
 .about-path__spine {
@@ -310,7 +310,7 @@
   bottom: 3rem;
   left: max(1.5rem, env(safe-area-inset-left));
   width: 1px;
-  background: linear-gradient(to bottom, #c6a46b, rgba(198, 164, 107, 0.28) 85%, transparent);
+  background: linear-gradient(to bottom, #4a0718, rgba(74, 7, 24, 0.18) 85%, transparent);
 }
 
 .about-era {
@@ -320,8 +320,8 @@
 }
 
 .about-era:nth-of-type(even) {
-  background: #fbfaf6;
-  box-shadow: -50vw 0 0 0 #fbfaf6, 50vw 0 0 0 #fbfaf6;
+  background: #ffffff;
+  box-shadow: -50vw 0 0 0 #ffffff, 50vw 0 0 0 #ffffff;
 }
 
 .about-era__spread {
@@ -353,7 +353,7 @@
 .about-era__dek {
   max-width: 24rem;
   margin: 0 0 1.5rem;
-  color: #3a3934;
+  color: #211f20;
   font-weight: 300;
   line-height: 1.6;
 }
@@ -371,7 +371,7 @@
   grid-template-columns: 2.1rem minmax(0, 1fr);
   gap: 0.85rem 1rem;
   padding-top: 1rem;
-  border-top: 1px solid rgba(198, 164, 107, 0.35);
+  border-top: 1px solid rgba(74, 7, 24, 0.22);
 }
 
 .about-stories li:first-child {
@@ -381,7 +381,7 @@
 
 .about-stories li > span {
   padding-top: 0.35rem;
-  color: #c6a46b;
+  color: #4a0718;
   font-size: 0.625rem;
   font-weight: 500;
   letter-spacing: 0.16em;
@@ -398,7 +398,7 @@
 
 .about-stories p {
   margin: 0;
-  color: #3a3934;
+  color: #211f20;
   font-size: 0.92rem;
   font-weight: 300;
   line-height: 1.55;
@@ -425,7 +425,7 @@
 .about-strip p {
   margin: 0.9rem 0 0;
   padding-top: 0.85rem;
-  border-top: 1px solid rgba(198, 164, 107, 0.35);
+  border-top: 1px solid rgba(74, 7, 24, 0.22);
   color: #8a857c;
   font-size: 0.6875rem;
   font-weight: 500;
@@ -434,8 +434,8 @@
 }
 
 .about-now {
-  background: #080808;
-  color: #fbfaf6;
+  background: #211f20;
+  color: #ffffff;
   padding-block: clamp(3.5rem, 8vw, 6rem);
 }
 
@@ -449,7 +449,7 @@
 .about-now .about-era__year,
 .about-now h3,
 .about-now .about-stories strong {
-  color: #fbfaf6;
+  color: #ffffff;
 }
 
 .about-now .about-era__dek,
@@ -458,13 +458,13 @@
 }
 
 .about-now .about-stories li {
-  border-top-color: rgba(198, 164, 107, 0.28);
+  border-top-color: rgba(74, 7, 24, 0.18);
 }
 
 .about-now__film {
   min-height: 16rem;
   overflow: hidden;
-  background: #111111;
+  background: #211f20;
 }
 
 .about-now__film video,
@@ -480,7 +480,7 @@
   align-items: center;
   min-height: min(38rem, 92vh);
   overflow: hidden;
-  color: #fbfaf6;
+  color: #ffffff;
   scroll-margin-top: 1.5rem;
 }
 
@@ -491,7 +491,7 @@
 }
 
 .about-future__reel {
-  background: #111111;
+  background: #211f20;
 }
 
 .about-future__veil {
@@ -505,14 +505,19 @@
   padding-block: clamp(3.5rem, 8vw, 6.5rem);
 }
 
+.about-now .about-stories li > span,
 .about-future__copy .eyebrow,
 .about-criteria .eyebrow {
-  color: #c6a46b;
+  color: #f2eee6;
+}
+
+.about-now .about-stories li {
+  border-top-color: rgba(242, 238, 230, 0.28);
 }
 
 .about-future__copy h2,
 .about-criteria h2 {
-  color: #fbfaf6;
+  color: #ffffff;
 }
 
 .about-future__copy p,
@@ -528,7 +533,7 @@
 }
 
 .about-criteria {
-  background: #080808;
+  background: #211f20;
   padding-block: clamp(3.5rem, 8vw, 6.5rem);
 }
 
@@ -573,6 +578,6 @@
 
   .about-future,
   .about-now__film {
-    background: #080808;
+    background: #211f20;
   }
 }

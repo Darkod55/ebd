@@ -15,7 +15,7 @@
 .ebd-syv .syv-ethics .about-chapter__body {
   max-width: 38rem;
   margin: 2rem auto 0;
-  color: #3a3934;
+  color: #211f20;
   font-weight: 300;
   line-height: 1.7;
 }
@@ -54,7 +54,7 @@
 
 .syv-grid h3 {
   margin: 0;
-  color: #111111;
+  color: #211f20;
   font-family: 'Cormorant Garamond', Georgia, serif;
   font-size: 1.2rem;
   font-style: italic;
@@ -77,7 +77,7 @@
 
 .syv-quote p {
   margin: 0;
-  color: #111111;
+  color: #211f20;
   font-family: 'Cormorant Garamond', Georgia, serif;
   font-size: clamp(1.65rem, 3vw, 2.15rem);
   font-style: italic;
@@ -87,7 +87,7 @@
 
 .syv-quote footer {
   margin-top: 1.25rem;
-  color: #8d6a38;
+  color: #4a0718;
   font-size: 0.75rem;
   font-style: normal;
   font-weight: 500;
@@ -99,13 +99,13 @@
 .syv-lede a,
 .ebd-syv .about-chapter__body a {
   color: inherit;
-  border-bottom: 1px solid #c6a46b;
+  border-bottom: 1px solid #4a0718;
   text-decoration: none;
 }
 
 .syv-ethics a:focus-visible,
 .ebd-syv .about-chapter__body a:focus-visible {
-  outline: 2px solid #8d6a38;
+  outline: 2px solid #4a0718;
   outline-offset: 3px;
 }
 

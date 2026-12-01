@@ -4,7 +4,6 @@
   $film = get_theme_file_uri('resources/video/ebd-hero.mp4');
   $poster = get_theme_file_uri('resources/video/ebd-hero-poster.jpg');
   $about = home_url('/about/');
-  $contact = \App\DemoCatalog::url('contact');
   $chapters = [
       ['n' => '01', 'title' => 'Our Legacy', 'text' => 'Founded in 2017 as an ethical fashion directory, with core values that will continue to shape our work.', 'href' => $about.'#legacy'],
       ['n' => '02', 'title' => 'Our Past', 'text' => 'Nearly a decade of building, learning, and refining – now seeing sustainability through a more discerning lens.', 'href' => $about.'#past'],
@@ -15,17 +14,7 @@
 @section('content')
   <div class="ebd-holding cover">
     <div class="cover-hero">
-      <header class="masthead ebd-frame cover">
-        <a class="brand" href="{{ home_url('/') }}" aria-label="Ethical Brand Directory">
-          <x-ebd-logo variant="light" />
-        </a>
-        <nav aria-label="Primary">
-          <a href="{{ $about }}#legacy">Legacy</a>
-          <a href="{{ $about }}#past">Past</a>
-          <a href="{{ $about }}#future">Future</a>
-          <a href="{{ $contact }}">Contact</a>
-        </nav>
-      </header>
+      @include('partials.site-bar')
 
       <main class="stage" id="main">
         <div class="reel" aria-hidden="true">

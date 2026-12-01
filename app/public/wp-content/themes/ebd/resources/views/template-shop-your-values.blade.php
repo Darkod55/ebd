@@ -6,8 +6,6 @@
 @extends('layouts.holding')
 
 @php
-  $aboutUrl = home_url('/about/');
-  $contact = \App\DemoCatalog::url('contact');
   $values = [
       ['file' => 'bespoke.png', 'name' => 'Bespoke'],
       ['file' => 'community.png', 'name' => 'Community'],
@@ -29,17 +27,7 @@
 
 @section('content')
   <div class="ebd-holding paper ebd-about ebd-syv">
-    <header class="masthead ebd-frame">
-      <a class="brand" href="{{ home_url('/') }}" aria-label="Ethical Brand Directory">
-        <x-ebd-logo variant="dark" />
-      </a>
-      <nav aria-label="Primary">
-        <a href="{{ $aboutUrl }}#legacy">Legacy</a>
-        <a href="{{ $aboutUrl }}#past">Past</a>
-        <a href="{{ $aboutUrl }}#future">Future</a>
-        <a href="{{ $contact }}">Contact</a>
-      </nav>
-    </header>
+    @include('partials.site-bar')
 
     <main id="main">
       <section class="syv-hero ebd-frame">

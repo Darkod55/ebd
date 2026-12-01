@@ -13,20 +13,20 @@
 @theme static {
   --color-*: initial;
 
-  --color-primary: #c6a46b;
-  --color-primary-dark: #8d6a38;
-  --color-secondary: #111111;
-  --color-tertiary: #f598a4;
-  --color-tertiary-light: #e8c6c4;
-  --color-gray: #f6f3ec;
-  --color-light: #e8e0d4;
-  --color-line: #e8e0d4;
-  --color-line-strong: #8a857c;
-  --color-body: #111111;
-  --color-muted: #8a857c;
-  --color-on-dark: #fbfaf6;
-  --color-white: #fbfaf6;
-  --color-black: #080808;
+  --color-primary: #4a0718;
+  --color-primary-dark: #4a0718;
+  --color-secondary: #211f20;
+  --color-tertiary: #d8cec1;
+  --color-tertiary-light: #f2eee6;
+  --color-gray: #f2eee6;
+  --color-light: #d8cec1;
+  --color-line: #d8cec1;
+  --color-line-strong: #a58c82;
+  --color-body: #211f20;
+  --color-muted: #a58c82;
+  --color-on-dark: #ffffff;
+  --color-white: #ffffff;
+  --color-black: #211f20;
 
   /**
    * Fluid section padding.

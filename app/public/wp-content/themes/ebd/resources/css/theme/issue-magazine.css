@@ -1656,7 +1656,7 @@ body.issue-reader:has(.mag-f1) #issue-stage {
 }
 
 .mag.mag-fashion {
-  --fashion-ink: #6e2432;
+  --fashion-ink: #4a0718;
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
   gap: 0;
@@ -1846,7 +1846,7 @@ body.issue-reader:has(.mag-f1) #issue-stage {
   overflow: hidden;
   background: var(--color-gray);
   color: var(--color-body);
-  --fashion-ink: #6e2432;
+  --fashion-ink: #4a0718;
 }
 
 .mag-essay__title {
@@ -2540,7 +2540,7 @@ body.issue-reader:has(.mag-f1) #issue-stage {
   --opener-bar: #3c0e14;
   --opener-paper: #f3f4f6;
   --opener-ink: #0a0a0a;
-  --opener-gold: #c6a46b;
+  --opener-gold: #f2eee6;
   --opener-body: #d4d4d0;
   display: grid;
   grid-template-rows: auto minmax(0, 1fr) auto;
