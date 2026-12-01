@@ -57,6 +57,10 @@ Supplied by the client, resized here. Not Unsplash.
 
 Advertisers in `app/issues/ads.php` (Maison Aurelle, Sable Route, Halden & Co., Vesper Atelier, Brancaster House, Lumen Press) are fictional.
 
+## Shop Your Values
+
+The fifteen value marks on `/shop-your-values/` are the directory’s own icons, published at https://ethicalbranddirectory.com/shop-your-values/ and saved in `resources/images/values/`.
+
 ## About page
 
 Photographs and the short 2026 film on the about page are the pictures published at https://ethicalbranddirectory.com/about/. They are the directory’s own photographs of its team and events, saved in `resources/images/about/`. `resources/video/ebd-2026.mp4` is the 2026 film from the same page. The future chapter reuses the homepage hero film.

@@ -1,0 +1,123 @@
+/**
+ * Shop Your Values. Paper holding page, not the old icon-wall layout.
+ */
+.ebd-syv .syv-hero {
+  padding-top: clamp(4.5rem, 10vw, 7.5rem);
+  padding-bottom: clamp(1rem, 3vw, 2rem);
+  text-align: center;
+}
+
+.ebd-syv .syv-hero .gold-rule {
+  margin: 1.5rem auto 0;
+}
+
+.ebd-syv .syv-lede,
+.ebd-syv .syv-ethics .about-chapter__body {
+  max-width: 38rem;
+  margin: 2rem auto 0;
+  color: #3a3934;
+  font-weight: 300;
+  line-height: 1.7;
+}
+
+.ebd-syv .syv-lede {
+  text-align: center;
+}
+
+.syv-marks {
+  padding-top: clamp(3.5rem, 8vw, 6rem);
+  padding-bottom: clamp(2rem, 5vw, 3.5rem);
+  text-align: center;
+}
+
+.syv-grid {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 2.25rem 1.5rem;
+  margin: 2.5rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.syv-grid li {
+  min-width: 0;
+}
+
+.syv-grid img {
+  display: block;
+  width: min(100%, 7.5rem);
+  height: auto;
+  margin: 0 auto 0.85rem;
+  aspect-ratio: 1;
+  object-fit: contain;
+}
+
+.syv-grid h3 {
+  margin: 0;
+  color: #111111;
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: 1.2rem;
+  font-style: italic;
+  font-weight: 400;
+  line-height: 1.2;
+}
+
+.syv-ethics {
+  padding-top: clamp(3rem, 7vw, 5rem);
+  padding-bottom: clamp(3rem, 7vw, 5rem);
+  text-align: center;
+}
+
+.syv-quote {
+  max-width: 36rem;
+  margin: 2.5rem auto;
+  padding: 0;
+  border: 0;
+}
+
+.syv-quote p {
+  margin: 0;
+  color: #111111;
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: clamp(1.65rem, 3vw, 2.15rem);
+  font-style: italic;
+  font-weight: 400;
+  line-height: 1.25;
+}
+
+.syv-quote footer {
+  margin-top: 1.25rem;
+  color: #8d6a38;
+  font-size: 0.75rem;
+  font-style: normal;
+  font-weight: 500;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+}
+
+.syv-ethics a,
+.syv-lede a,
+.ebd-syv .about-chapter__body a {
+  color: inherit;
+  border-bottom: 1px solid #c6a46b;
+  text-decoration: none;
+}
+
+.syv-ethics a:focus-visible,
+.ebd-syv .about-chapter__body a:focus-visible {
+  outline: 2px solid #8d6a38;
+  outline-offset: 3px;
+}
+
+@media (max-width: 900px) {
+  .syv-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 560px) {
+  .syv-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.75rem 1rem;
+  }
+}
