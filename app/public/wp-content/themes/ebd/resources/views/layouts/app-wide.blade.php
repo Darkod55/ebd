@@ -31,9 +31,6 @@
       @endif
 
       @include('sections.footer')
-      @unless (is_front_page())
-        @include('components.contact-fab')
-      @endunless
     </div>
 
     @php(do_action('get_footer'))

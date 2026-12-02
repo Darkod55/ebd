@@ -14,8 +14,6 @@
 @section('content')
   <div class="ebd-holding cover">
     <div class="cover-hero">
-      @include('partials.site-bar')
-
       <main class="stage" id="main">
         <div class="reel" aria-hidden="true">
           <div class="clip">
@@ -85,17 +83,6 @@
         </p>
         <a class="involve" href="mailto:info@robertastylelee.co.uk?subject=EBD%20magazine%20%E2%80%94%20sponsorship%2C%20partnership%20or%20advertorial">Sponsorship · Partnership · Advertorial</a>
       </section>
-
-      <footer class="site-footer ebd-frame paper">
-        <p class="founder">
-          Founded by <a href="https://robertastylelee.co.uk">Roberta Lee</a>
-        </p>
-        <nav aria-label="Footer">
-          <a href="{{ home_url('/legal/privacy-policy/') }}">Privacy</a>
-          <a href="{{ home_url('/legal/terms-of-use/') }}">Terms</a>
-          <a href="{{ home_url('/legal/legal-notice/') }}">Legal</a>
-        </nav>
-      </footer>
     </div>
   </div>
 @endsection

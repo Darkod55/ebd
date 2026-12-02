@@ -463,6 +463,14 @@ function syncSiteChromeHeight() {
   }
 
   document.documentElement.style.setProperty('--site-chrome-height', `${Math.round(height)}px`);
+
+  const siteBar = document.querySelector('.ebd-site-bar');
+  if (siteBar) {
+    document.documentElement.style.setProperty(
+      '--ebd-bar-height',
+      `${Math.round(siteBar.getBoundingClientRect().height)}px`,
+    );
+  }
 }
 
 /**

@@ -13,8 +13,6 @@
 
 @section('content')
   <div class="ebd-holding paper ebd-about">
-    @include('partials.site-bar')
-
     <main id="main">
       <section class="about-hero ebd-frame">
         <div class="about-hero__intro">
@@ -203,15 +201,6 @@
         <p class="copy involve-copy">If you would like to get involved with sponsorship, partnership or an advertorial in the new magazine, get in touch.</p>
         <a class="involve" href="mailto:info@robertastylelee.co.uk?subject=EBD%20magazine%20%E2%80%94%20sponsorship%2C%20partnership%20or%20advertorial">Sponsorship · Partnership · Advertorial</a>
       </section>
-
-      <footer class="site-footer ebd-frame">
-        <p class="founder">Founded by <a href="https://robertastylelee.co.uk">Roberta Lee</a></p>
-        <nav aria-label="Footer">
-          <a href="{{ home_url('/legal/privacy-policy/') }}">Privacy</a>
-          <a href="{{ home_url('/legal/terms-of-use/') }}">Terms</a>
-          <a href="{{ home_url('/legal/legal-notice/') }}">Legal</a>
-        </nav>
-      </footer>
     </main>
   </div>
 @endsection

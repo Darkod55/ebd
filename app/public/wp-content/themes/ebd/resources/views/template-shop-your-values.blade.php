@@ -27,8 +27,6 @@
 
 @section('content')
   <div class="ebd-holding paper ebd-about ebd-syv">
-    @include('partials.site-bar')
-
     <main id="main">
       <section class="syv-hero ebd-frame">
         <p class="eyebrow">The directory</p>
@@ -75,15 +73,6 @@
           <p>You can read more about <a href="{{ home_url('/ethics/') }}">Ethics</a> and <a href="{{ home_url('/sustainability/') }}">Sustainability</a> at EBD, and visit <a href="https://robertastylelee.co.uk/ethics-and-sustainability/">Roberta Style Lee</a> to see how it began.</p>
         </div>
       </section>
-
-      <footer class="site-footer ebd-frame">
-        <p class="founder">Founded by <a href="https://robertastylelee.co.uk">Roberta Lee</a></p>
-        <nav aria-label="Footer">
-          <a href="{{ home_url('/legal/privacy-policy/') }}">Privacy</a>
-          <a href="{{ home_url('/legal/terms-of-use/') }}">Terms</a>
-          <a href="{{ home_url('/legal/legal-notice/') }}">Legal</a>
-        </nav>
-      </footer>
     </main>
   </div>
 @endsection

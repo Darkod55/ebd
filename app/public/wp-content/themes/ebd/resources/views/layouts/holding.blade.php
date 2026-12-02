@@ -16,7 +16,11 @@
       {{ __('Skip to content', 'sage') }}
     </a>
 
+    @include('sections.header')
+
     @yield('content')
+
+    @include('sections.footer')
 
     @stack('scripts')
 
