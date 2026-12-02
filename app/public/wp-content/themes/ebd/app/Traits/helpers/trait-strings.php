@@ -426,8 +426,8 @@ trait strings
      * Render post content with heading anchors and a nested table of contents.
      *
      * Collects H2/H3 (skipping Rank Math FAQ questions), ensures unique ids,
-     * and returns filtered HTML plus a nested TOC (H3 under H2). TOC is only
-     * returned when there are at least 4 eligible headings.
+     * and returns filtered HTML plus a nested TOC (H3 under H2). The TOC is
+     * empty when the post has no eligible headings.
      *
      * @return array{
      *   content: string,
@@ -493,7 +493,7 @@ trait strings
 
         $toc = [];
 
-        if (count($flat) >= 4) {
+        if ($flat !== []) {
             foreach ($flat as $item) {
                 if ((int) $item['level'] === 2) {
                     $toc[] = [
