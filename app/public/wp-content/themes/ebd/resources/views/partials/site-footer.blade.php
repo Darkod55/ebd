@@ -1,8 +1,8 @@
 <footer class="ebd-site-footer">
-  <div class="ebd-site-footer__grid">
+  <div class="ebd-site-footer__main">
     <div class="ebd-site-footer__pitch">
       <p class="ebd-site-footer__eyebrow">What’s Coming</p>
-      <h2 class="ebd-site-footer__title">Editorials, Interviews &amp; Storytelling</h2>
+      <h2 class="ebd-site-footer__title">Editorials, Interviews<br>&amp; Storytelling</h2>
       <p class="ebd-site-footer__lede">Join us as we redefine luxury and help set a new standard.</p>
     </div>
 
@@ -14,9 +14,11 @@
       <button type="submit">Join the waitlist</button>
       <p class="ebd-site-footer__status" role="status" hidden></p>
     </form>
+  </div>
 
-    <div class="ebd-site-footer__aside">
-      <p>If you would like to get involved with sponsorship, partnership or an advertorial in the new magazine, get in touch.</p>
+  <div class="ebd-site-footer__meta">
+    <p class="ebd-site-footer__note">If you would like to get involved with sponsorship, partnership or an advertorial in the new magazine, get in touch.</p>
+    <div class="ebd-site-footer__bar">
       <a class="ebd-site-footer__involve" href="mailto:info@robertastylelee.co.uk?subject=EBD%20magazine%20%E2%80%94%20sponsorship%2C%20partnership%20or%20advertorial">Sponsorship · Partnership · Advertorial</a>
       <p class="ebd-site-footer__founder">
         Founded by <a href="https://robertastylelee.co.uk">Roberta Lee</a>

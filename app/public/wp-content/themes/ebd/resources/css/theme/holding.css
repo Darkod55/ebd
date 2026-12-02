@@ -458,11 +458,11 @@ body:has(.post-related) {
   }
 }
 
-.ebd-site-footer__grid {
+.ebd-site-footer__main {
   display: grid;
-  grid-template-columns: minmax(0, 1.15fr) minmax(14rem, 0.85fr) minmax(0, 1fr);
-  gap: 1.25rem 2rem;
-  align-items: start;
+  grid-template-columns: minmax(0, 1fr) minmax(16rem, 22rem);
+  gap: 1.5rem 3rem;
+  align-items: center;
 }
 
 .ebd-site-footer a {
@@ -492,11 +492,34 @@ body:has(.post-related) {
 }
 
 .ebd-site-footer__lede,
-.ebd-site-footer__aside p {
-  margin: 0.55rem 0 0;
-  font-size: 0.875rem;
+.ebd-site-footer__note {
+  margin: 0.7rem 0 0;
+  max-width: 28rem;
+  font-size: 0.9375rem;
   font-weight: 300;
   line-height: 1.5;
+}
+
+.ebd-site-footer__note {
+  max-width: 36rem;
+  margin: 0;
+  font-size: 0.8125rem;
+}
+
+.ebd-site-footer__meta {
+  display: grid;
+  gap: 0.85rem;
+  margin-top: 1.35rem;
+  padding-top: 1.1rem;
+  border-top: 1px solid rgba(74, 7, 24, 0.16);
+}
+
+.ebd-site-footer__bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.65rem 1.75rem;
 }
 
 .ebd-site-footer__waitlist {
@@ -555,8 +578,7 @@ body:has(.post-related) {
 
 .ebd-site-footer__involve {
   display: inline-block;
-  margin-top: 0.7rem;
-  padding-bottom: 0.15rem;
+  padding-bottom: 0.12rem;
   border-bottom: 1px solid #4a0718;
   font-size: 0.625rem;
   font-weight: 500;
@@ -565,7 +587,7 @@ body:has(.post-related) {
 }
 
 .ebd-site-footer__founder {
-  margin: 1.1rem 0 0;
+  margin: 0;
   font-size: 0.8125rem;
   font-weight: 400;
   letter-spacing: 0.02em;
@@ -580,7 +602,7 @@ body:has(.post-related) {
   display: flex;
   flex-wrap: wrap;
   gap: 0.45rem 1rem;
-  margin: 0.45rem 0 0;
+  margin: 0 0 0 auto;
   padding: 0;
   font-size: 0.6875rem;
   font-weight: 400;
@@ -596,14 +618,20 @@ body:has(.post-related) {
   outline-offset: 3px;
 }
 
-@media (max-width: 960px) {
-  .ebd-site-footer__grid {
-    grid-template-columns: 1fr;
-    gap: 1.35rem;
-  }
-}
-
 @media (max-width: 800px) {
+  .ebd-site-footer__main {
+    grid-template-columns: 1fr;
+    gap: 1.25rem;
+  }
+
+  .ebd-site-footer__lede {
+    max-width: none;
+  }
+
+  .ebd-site-footer nav {
+    margin-left: 0;
+  }
+
   .ebd-holding .cover-page {
     padding-block: 4.5rem 3.5rem;
   }
@@ -665,11 +693,6 @@ body:has(.post-related) {
   .ebd-holding .waitlist {
     width: 100%;
     margin-bottom: 2.75rem;
-  }
-
-  .ebd-site-footer__grid {
-    grid-template-columns: 1fr;
-    gap: 1.35rem;
   }
 
 }
