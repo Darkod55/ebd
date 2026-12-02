@@ -6,7 +6,7 @@
     'variant' => 'dark',
 ])
 
-<p {{ $attributes->class(['ebd-logo', 'ebd-logo--'.$variant]) }} role="img" aria-label="Ethical Brand Directory">
+<span {{ $attributes->class(['ebd-logo', 'ebd-logo--'.$variant]) }} role="img" aria-label="Ethical Brand Directory">
   <span class="ebd-logo__name">Ethical Brand</span>
   <span class="ebd-logo__box">Directory</span>
-</p>
+</span>

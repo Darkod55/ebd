@@ -14,6 +14,10 @@
 @section('content')
   <div class="ebd-holding cover">
     <div class="cover-hero">
+      <a class="hero-mark ebd-frame" href="{{ home_url('/') }}">
+        <x-ebd-logo variant="light" />
+      </a>
+
       <main class="stage" id="main">
         <div class="reel" aria-hidden="true">
           <div class="clip">
@@ -60,41 +64,4 @@
       @endforeach
     </nav>
   </div>
-
-  <div class="ebd-holding paper">
-    <div class="paper-band">
-      <section class="invite ebd-frame" aria-labelledby="invite-title">
-        <p class="eyebrow">What’s Coming</p>
-        <h2 id="invite-title">Editorials, Interviews &amp; Storytelling</h2>
-        <hr class="gold-rule">
-        <p class="copy close">Join us as we redefine luxury and help set a new standard.</p>
-
-        <form class="waitlist" id="ebd-waitlist" method="post" action="{{ home_url('/') }}">
-          <label class="sr" for="ebd-waitlist-name">Name</label>
-          <input id="ebd-waitlist-name" type="text" name="name" placeholder="Your name" autocomplete="name" required>
-          <label class="sr" for="ebd-waitlist-email">Email</label>
-          <input id="ebd-waitlist-email" type="email" name="email" placeholder="Your email" autocomplete="email" required>
-          <button type="submit">Join the waitlist</button>
-          <p class="status" role="status" hidden></p>
-        </form>
-
-        <p class="copy involve-copy">
-          If you would like to get involved with sponsorship, partnership or an advertorial in the new magazine, get in touch.
-        </p>
-        <a class="involve" href="mailto:info@robertastylelee.co.uk?subject=EBD%20magazine%20%E2%80%94%20sponsorship%2C%20partnership%20or%20advertorial">Sponsorship · Partnership · Advertorial</a>
-      </section>
-    </div>
-  </div>
 @endsection
-
-@push('scripts')
-  <script>
-    document.getElementById('ebd-waitlist')?.addEventListener('submit', (event) => {
-      event.preventDefault();
-      const status = event.currentTarget.querySelector('.status');
-      if (!status) return;
-      status.hidden = false;
-      status.textContent = 'This preview keeps your details on the page. The waitlist is not connected yet.';
-    });
-  </script>
-@endpush

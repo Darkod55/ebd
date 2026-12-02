@@ -193,14 +193,6 @@
         <p>We remain inclusive. We list vegan and non-vegan brands, and brands that use traditional and innovative processes and materials of every kind. For us craftsmanship is key and a brand’s progress matters more than a perfect tick list of credentials.</p>
       </section>
 
-      <section class="invite ebd-frame" aria-labelledby="invite-title">
-        <p class="eyebrow">What’s Coming</p>
-        <h2 id="invite-title">Editorials, Interviews &amp; Storytelling</h2>
-        <hr class="gold-rule">
-        <p class="copy close">Join us as we redefine luxury and help set a new standard.</p>
-        <p class="copy involve-copy">If you would like to get involved with sponsorship, partnership or an advertorial in the new magazine, get in touch.</p>
-        <a class="involve" href="mailto:info@robertastylelee.co.uk?subject=EBD%20magazine%20%E2%80%94%20sponsorship%2C%20partnership%20or%20advertorial">Sponsorship · Partnership · Advertorial</a>
-      </section>
     </main>
   </div>
 @endsection
