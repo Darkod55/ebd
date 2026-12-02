@@ -14,10 +14,6 @@
 @section('content')
   <div class="ebd-holding cover">
     <div class="cover-hero">
-      <a class="hero-mark ebd-frame" href="{{ home_url('/') }}">
-        <x-ebd-logo variant="light" />
-      </a>
-
       <main class="stage" id="main">
         <div class="reel" aria-hidden="true">
           <div class="clip">

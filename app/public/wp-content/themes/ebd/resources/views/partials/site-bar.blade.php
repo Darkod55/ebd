@@ -21,7 +21,9 @@
 
 <header class="ebd-site-bar">
   <div class="ebd-site-bar__inner">
-    <a class="ebd-wordmark" href="{{ home_url('/') }}" aria-label="Ethical Brand Directory">EBD</a>
+    <a class="ebd-site-bar__logo" href="{{ home_url('/') }}">
+      <x-ebd-logo variant="light" />
+    </a>
     <nav aria-label="Primary">
       @foreach ($links as $link)
         <a href="{{ $link['url'] }}" @if (($current ?? '') === $link['key']) class="is-current" aria-current="page" @endif>{{ $link['label'] }}</a>

@@ -124,18 +124,10 @@
   background: var(--ebd-black);
 }
 
-.ebd-holding .cover-hero .masthead,
-.ebd-holding .hero-mark {
+.ebd-holding .cover-hero .masthead {
   position: relative;
   z-index: 3;
   background: var(--ebd-black);
-}
-
-.ebd-holding .hero-mark {
-  display: flex;
-  align-items: center;
-  padding-top: 1.75rem;
-  padding-bottom: 1.15rem;
 }
 
 .ebd-holding .stage {
@@ -680,10 +672,6 @@ body:has(.post-related) {
     gap: 1.35rem;
   }
 
-  .ebd-holding .hero-mark {
-    padding-top: 1.15rem;
-    padding-bottom: 1.15rem;
-  }
 }
 
 .ebd-holding.cover .deck em,
@@ -716,16 +704,34 @@ body:has(.post-related) {
   padding-right: max(clamp(1.5rem, 5vw, 3.5rem), env(safe-area-inset-right, 0px));
 }
 
-.ebd-wordmark {
+.ebd-site-bar__logo {
+  display: flex;
+  flex: 0 0 auto;
+  align-items: center;
+  padding-block: 0.7rem;
   color: #ffffff;
-  font-family: 'Cormorant Garamond', Georgia, serif;
-  font-size: 1.35rem;
-  font-weight: 400;
-  letter-spacing: 0.56em;
-  line-height: 1;
-  padding-right: 0.56em;
   text-decoration: none;
-  text-transform: uppercase;
+}
+
+.ebd-site-bar .ebd-logo {
+  color: #ffffff;
+  font-weight: 400;
+}
+
+.ebd-site-bar .ebd-logo__name {
+  margin-right: -0.18em;
+  padding: 0 0.02em 0.18rem 0.18em;
+  font-size: 1.15rem;
+  font-weight: 400;
+  letter-spacing: 0.18em;
+}
+
+.ebd-site-bar .ebd-logo__box {
+  margin-top: 0.2rem;
+  padding: 0.28em 0.2em 0.22em 0.28em;
+  font-size: 0.98rem;
+  font-weight: 500;
+  letter-spacing: 0.16em;
 }
 
 .ebd-site-bar nav {
@@ -751,7 +757,7 @@ body:has(.post-related) {
 }
 
 .ebd-site-bar nav a:focus-visible,
-.ebd-wordmark:focus-visible {
+.ebd-site-bar__logo:focus-visible {
   outline: 2px solid #ffffff;
   outline-offset: 4px;
 }
