@@ -44,33 +44,6 @@ return [
             ],
         ],
         [
-            'slug' => 'show-the-love',
-            'title' => 'Show the Love',
-            'layout' => 'cover-masthead',
-            'placeholder' => true,
-            'thumbnail' => 'Cover_Fashion_Editorial_Placeholder_EBD_Magazine_2026.webp',
-            'data' => [
-                'heading' => 'Show the Love',
-                'dek' => 'Redefining what luxury looks like.',
-                'issue_line' => 'Issue 01 | Winter 2026',
-                'note' => 'Draft cover line. Photograph is a placeholder.',
-                'image' => 'Cover_Fashion_Editorial_Placeholder_EBD_Magazine_2026.webp',
-                'image_alt' => 'Placeholder fashion photograph. Not the Show the Love shoot.',
-                'logo' => 'light',
-                // scrim: dark | light | none. strength is 0–1. panel puts a solid plate behind the lines.
-                'scrim' => 'dark',
-                'scrim_strength' => 0.84,
-                'panel' => false,
-                'lines' => [
-                    ['section' => 'Motorsport', 'text' => 'Formula 1, beyond the glitz — Thiemo Albers-Daly'],
-                    ['section' => 'Family', 'text' => 'Putting family values into practice — Dr. Stacy Feiner'],
-                    ['section' => 'Wealth', 'text' => 'The freedom to choose — Ildiko Markus'],
-                    ['section' => 'Beauty', 'text' => 'Orveda, a beauty editor’s pick — Viorela Coman'],
-                    ['section' => 'Impact', 'text' => 'Making an extraordinary difference — Priscilla Stephan'],
-                ],
-            ],
-        ],
-        [
             'slug' => 'contents',
             'title' => 'Contents',
             'layout' => 'contents-index',
