@@ -2778,3 +2778,138 @@ body.issue-reader:has(.mag-f1) #issue-stage {
     font-size: 1rem;
   }
 }
+
+.mag.mag-colour {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  height: 100%;
+  min-height: 0;
+  padding: 0;
+  overflow: hidden;
+  background: #ffffff;
+  color: #161616;
+}
+
+.mag-colour__edit {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  min-width: 0;
+  min-height: 0;
+  gap: 0.35rem;
+  padding: 1.1rem 0.8rem 1rem 0.7rem;
+}
+
+.mag-colour__name {
+  align-self: center;
+  margin: 0;
+  writing-mode: vertical-rl;
+  transform: rotate(180deg);
+  font-family: var(--font-heading);
+  font-size: clamp(2.4rem, 6.4vh, 4.1rem);
+  font-weight: 500;
+  letter-spacing: -0.03em;
+  line-height: 0.82;
+}
+
+.mag-colour__board {
+  position: relative;
+  min-width: 0;
+  min-height: 0;
+}
+
+.mag-colour__item {
+  position: absolute;
+  margin: 0;
+}
+
+.mag-colour__item picture,
+.mag-colour__item img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.mag-colour__num {
+  position: absolute;
+  z-index: 1;
+  color: #161616;
+  font-family: var(--font-heading);
+  font-size: clamp(0.85rem, 1.6vh, 1.05rem);
+  font-weight: 500;
+  line-height: 1;
+}
+
+.mag-colour__item--case { top: 0; left: 4%; width: 42%; height: 32%; }
+.mag-colour__item--case .mag-colour__num { top: 6%; left: -1.1rem; }
+.mag-colour__item--tie { top: 0; left: 48%; width: 16%; height: 34%; }
+.mag-colour__item--tie .mag-colour__num { top: 4%; right: -0.2rem; left: auto; }
+.mag-colour__item--carafe { top: 10%; left: 66%; width: 30%; height: 40%; }
+.mag-colour__item--carafe .mag-colour__num { top: 18%; left: -0.15rem; }
+.mag-colour__item--shoe { top: 36%; left: 6%; width: 38%; height: 26%; }
+.mag-colour__item--shoe .mag-colour__num { top: -0.15rem; left: -0.2rem; }
+.mag-colour__item--brush { top: 40%; left: 48%; width: 28%; height: 26%; }
+.mag-colour__item--brush .mag-colour__num { top: 42%; right: -0.15rem; left: auto; }
+.mag-colour__item--scarf { top: 66%; left: 34%; width: 40%; height: 32%; }
+.mag-colour__item--scarf .mag-colour__num { top: -0.2rem; right: 8%; left: auto; }
+.mag-colour__item--polish { top: 70%; left: 68%; width: 20%; height: 26%; }
+.mag-colour__item--polish .mag-colour__num { top: 8%; left: -0.85rem; }
+
+.mag-colour__credits {
+  position: absolute;
+  left: 0;
+  bottom: 3%;
+  width: 30%;
+  margin: 0;
+  padding-right: 0.4rem;
+  background: #ffffff;
+  color: #161616;
+  font-size: clamp(0.48rem, 1.05vh, 0.62rem);
+  font-weight: 400;
+  line-height: 1.35;
+}
+
+.mag-colour__plate {
+  margin: 0;
+  min-width: 0;
+  min-height: 0;
+  overflow: hidden;
+}
+
+.mag-colour__plate picture,
+.mag-colour__plate img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+@media (width < 64rem) {
+  .mag.mag-colour {
+    display: flex;
+    flex-direction: column;
+    height: auto;
+    overflow: visible;
+  }
+
+  .mag-colour__edit,
+  .mag-colour__plate {
+    min-height: calc(100dvh - var(--issue-nav-offset));
+  }
+
+  .mag-colour__name {
+    writing-mode: horizontal-tb;
+    transform: none;
+    font-size: clamp(2.4rem, 11vw, 3.4rem);
+  }
+
+  .mag-colour__edit {
+    grid-template-columns: minmax(0, 1fr);
+    align-content: start;
+  }
+
+  .mag-colour__board {
+    height: calc(100dvh - var(--issue-nav-offset) - 5rem);
+  }
+}

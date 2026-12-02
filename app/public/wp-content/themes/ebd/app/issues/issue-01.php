@@ -231,6 +231,29 @@ return [
             ],
         ],
         [
+            'slug' => 'colour-edit',
+            'title' => 'Colour Edit',
+            'layout' => 'colour-edit',
+            'placeholder' => true,
+            'thumbnail' => 'Colour_Edit_Aqua_Plate_Placeholder_EBD_Magazine_2026.webp',
+            'data' => [
+                // Swap each cutout for the real Colour Edit products when the files arrive.
+                'heading' => 'Colour Edit',
+                'plate' => 'Colour_Edit_Aqua_Plate_Placeholder_EBD_Magazine_2026.webp',
+                'plate_alt' => 'Placeholder. An aqua collage with the line Aqua Splash, Pantone Colour of 2027. Not a finished colour story.',
+                'credits' => '1. Case by XX  2. Tie by XX  3. Carafe by XX  4. Shoes by XX  5. Brush by XX  6. Scarf by XX  7. Polish by XX',
+                'items' => [
+                    ['slot' => 'case', 'n' => '1.', 'file' => 'Colour_Edit_Case_Placeholder_EBD_Magazine_2026.webp', 'alt' => 'Placeholder. An open green case of counters. Not a finished Colour Edit product.'],
+                    ['slot' => 'tie', 'n' => '2.', 'file' => 'Colour_Edit_Tie_Placeholder_EBD_Magazine_2026.webp', 'alt' => 'Placeholder. A teal necktie. Not a finished Colour Edit product.'],
+                    ['slot' => 'carafe', 'n' => '3.', 'file' => 'Colour_Edit_Carafe_Placeholder_EBD_Magazine_2026.webp', 'alt' => 'Placeholder. A turquoise glass carafe. Not a finished Colour Edit product.'],
+                    ['slot' => 'shoe', 'n' => '4.', 'file' => 'Colour_Edit_Shoe_Placeholder_EBD_Magazine_2026.webp', 'alt' => 'Placeholder. A turquoise platform sandal. Not a finished Colour Edit product.'],
+                    ['slot' => 'brush', 'n' => '5.', 'file' => 'Colour_Edit_Brush_Placeholder_EBD_Magazine_2026.webp', 'alt' => 'Placeholder. A pale green toothbrush and case. Not a finished Colour Edit product.'],
+                    ['slot' => 'scarf', 'n' => '6.', 'file' => 'Colour_Edit_Scarf_Placeholder_EBD_Magazine_2026.webp', 'alt' => 'Placeholder. A floral scarf in blue and green. Not a finished Colour Edit product.'],
+                    ['slot' => 'polish', 'n' => '7.', 'file' => 'Colour_Edit_Polish_Placeholder_EBD_Magazine_2026.webp', 'alt' => 'Placeholder. A bottle of turquoise nail polish. Not a finished Colour Edit product.'],
+                ],
+            ],
+        ],
+        [
             'slug' => 'style-identity-gap',
             'title' => 'Style Identity Gap',
             'layout' => 'identity-gap',

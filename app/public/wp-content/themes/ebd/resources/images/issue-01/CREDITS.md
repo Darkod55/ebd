@@ -42,6 +42,14 @@ Unsplash photographs are used under the [Unsplash Licence](https://unsplash.com/
 | `Still_Party_Shirt_Placeholder_EBD_Magazine_2026` | https://www.pexels.com/photo/man-in-black-and-white-floral-button-up-shirt-and-white-shorts-9637741/ |
 | `Ad_Simon_Lloyd_Fish_Jacket_Placeholder_EBD_Magazine_2026` | https://www.pexels.com/photo/purple-jacket-on-mannequin-19060012/ |
 | `Ad_Simon_Lloyd_Fish_QR_Placeholder_EBD_Magazine_2026` | Generated placeholder. Encodes the words “SIMON LLOYD FISH placeholder”. |
+| `Colour_Edit_Case_Placeholder_EBD_Magazine_2026` | Cut from the Colour Edit board supplied for this spread. Placeholder product. |
+| `Colour_Edit_Tie_Placeholder_EBD_Magazine_2026` | Cut from the Colour Edit board supplied for this spread. Placeholder product. |
+| `Colour_Edit_Carafe_Placeholder_EBD_Magazine_2026` | Cut from the Colour Edit board supplied for this spread. Placeholder product. |
+| `Colour_Edit_Shoe_Placeholder_EBD_Magazine_2026` | Cut from the Colour Edit board supplied for this spread. Placeholder product. |
+| `Colour_Edit_Brush_Placeholder_EBD_Magazine_2026` | Cut from the Colour Edit board supplied for this spread. Placeholder product. |
+| `Colour_Edit_Scarf_Placeholder_EBD_Magazine_2026` | Cut from the Colour Edit board supplied for this spread. Placeholder product. |
+| `Colour_Edit_Polish_Placeholder_EBD_Magazine_2026` | Cut from the Colour Edit board supplied for this spread. Placeholder product. |
+| `Colour_Edit_Aqua_Plate_Placeholder_EBD_Magazine_2026` | The aqua collage from the Colour Edit board supplied for this spread. The line “Aqua Splash, Pantone Colour of 2027” is part of that plate. |
 
 Supplied by the client, resized here. Not Unsplash.
 
